@@ -1,3 +1,3 @@
 Shiden Visual Novel Editor はUE5で簡単にノベルゲームを製作できるプラグインです。
 
-![image](https://github.com/user-attachments/assets/4700a131-c693-4bf8-af7c-b507110794a9)
+![Shiden](https://github.com/user-attachments/assets/3029cdc2-5460-45dd-8463-c78356569b76)
