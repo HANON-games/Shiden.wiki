@@ -20,7 +20,7 @@ The contents of AdditionalProperties for each command are as follows:
 In the Text command, text for each Text Type contained in the target Text Widget is stored in AdditionalProperties.  
 The Key is the Text Type, and the Value is the text content for that Text Type.
 
-For details about Text Widget, see [04. Widget Editing](https://github.com/HANON-games/Shiden/wiki/04.-Widget-Editing#text-widget).
+For details about Text Widget, see [04. Widget Editing](https://github.com/HANON-games/Shiden/wiki/Widget-Editing#text-widget).
 
 ### Options Command
 
