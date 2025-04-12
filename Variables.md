@@ -1,0 +1,66 @@
+This page explains variables in Shiden.
+
+## Types of Variables
+
+There are the following types of variables:
+
+|Type|Details|
+|-|-|
+|UserVariable|Variables saved per save slot|
+|SystemVariable|Variables saved in system save|
+|LocalVariable|Variables that can only be used within the current scenario|
+|PredefinedVariable|Basic configuration values among SystemVariables that are predefined|
+
+## Variable Data Types
+
+There are 7 variable data types:
+
+- Boolean
+- String
+- AssetPath
+- Integer
+- Float
+- Vector2
+- Vector3
+
+AssetPath type is an alias of String type.  
+Internally, it is treated as a String.
+
+## Modifying Variables
+
+Variables can be modified using the following commands:
+
+- AssignVariable command
+- Calculation command
+- Random command
+
+They can also be modified through Blueprint.
+
+## PredefinedSystemVariable
+
+PredefinedSystemVariable includes the following items:<br>
+PredefinedSystemVariable stores system variables that may be changed in-game.
+
+|Parameter Name|Details|
+|-|-|
+|SkipSpeedRate|Specifies the playback speed during conversation skip.|
+|MasterVolume|Sets the master volume.|
+|BgmVolume|Sets the BGM volume.|
+|SeVolume|Sets the SE volume.|
+|VoiceVolume|Sets the voice volume.|
+|LanguageIndex|Specifies the language setting as a number.<br>0 corresponds to the default language, 1 to language 2, and so on.|
+|CharacterWaitTime|Specifies the text speed per character.|
+|AutoModeWaitTime|In auto mode, specifies how many seconds to wait after displaying text before moving to the next command.|
+|ShouldWaitForVoiceInAutoMode|Specifies whether to wait for voice playback to finish after displaying text in auto mode.|
+|VoiceStopCondition|Specifies voice stop settings. Can automatically stop the previous voice when advancing dialogue or when the next voice plays.|
+|SkipCondition|Specifies the conditions under which text can be skipped.|
+|ClickWaitingGlyph|Specifies the click waiting glyph.|
+|PlatformName|Contains the platform name. This value is automatically updated.|
+
+## Changing PredefinedSystemVariable Default Values
+
+Default values for PredefinedSystemVariable can be specified in ProjectSettings.<br>
+To reflect these default values in the editor, open Shiden Debugger and click `Reset Predefined System Variables of System Save`.<br>
+(Since values already saved in system save take precedence, you need to overwrite the system save with default values.)
+
+![image](https://github.com/user-attachments/assets/8af8fae8-e751-4872-8566-0d3e6d8c04ce)
