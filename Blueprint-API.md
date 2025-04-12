@@ -1,21 +1,21 @@
-This page explains the Blueprint API defined in Shiden.
+このページでは Shiden で定義されている Blueprint API について解説します。
 
-## About Categories
+## カテゴリについて
 
-The Blueprint API provided by Shiden is included in the `Shiden Visual Novel` category.<br>
-There is also a `SvnInternal` category, but **this is for internal implementation and should not be used in principle.**
+Shiden が提供している Blueprint API は `Shiden Visual Novel` カテゴリに含まれています。<br>
+このほかにも `SvnInternal` カテゴリがありますが、**こちらは内部実装向けのものであり、原則使用しないでください。**
 
 ## MacroLibrary
 
-These are macros intended for use with Shiden Actor.
+Shiden Actor で使用することを想定したマクロです。
 
-|Macro Name|Details|
+|マクロ名|詳細|
 |-|-|
-|PlayScenariosUntilComplete|Plays a scenario.<br>Handles cases where another scenario is called within the scenario or save data is loaded.<br>You should generally use this macro.|
-|PlayScenariosFromSaveUntilComplete|Plays a scenario from a specified save slot.<br>Handles cases where another scenario is called within the scenario or save data is loaded.<br>You should generally use this macro.|
-|PlayScenario|Plays a scenario.<br>Requires proper handling as it ends when the scenario status becomes Break, Complete, or Error.|
-|PlayScenarioByPackageName|Plays a scenario specified by package name.<br>Requires proper handling as it ends when the scenario status becomes Break, Complete, or Error.|
-|PlayScenarioFromSave|Plays a scenario from a specified save slot.<br>Requires proper handling as it ends when the scenario status becomes Break, Complete, or Error.|
+|PlayScenariosUntilComplete|シナリオを再生します。<br>シナリオ内で別シナリオが呼ばれたケースやセーブデータのロードが行われたケースにも対応しています。<br>基本的にはこのマクロを使用してください。|
+|PlayScenariosFromSaveUntilComplete|セーブスロットを指定してシナリオを再生します。<br>シナリオ内で別シナリオが呼ばれたケースやセーブデータのロードが行われたケースにも対応しています。<br>基本的にはこのマクロを使用してください。|
+|PlayScenario|シナリオを再生します。<br>シナリオのステータスがBreak、Complete、Errorのいずれかになった場合に終了するので適切にハンドリングを行う必要があります。|
+|PlayScenarioByPackageName|パッケージ名を指定してシナリオを再生します。<br>シナリオのステータスがBreak、Complete、Errorのいずれかになった場合に終了するので適切にハンドリングを行う必要があります。|
+|PlayScenarioFromSave|セーブスロットを指定してシナリオを再生します。<br>シナリオのステータスがBreak、Complete、Errorのいずれかになった場合に終了するので適切にハンドリングを行う必要があります。|
 
 ![image](https://github.com/user-attachments/assets/e0a6f565-885e-47eb-a0fb-81b8c140d1aa)
 
@@ -23,186 +23,186 @@ These are macros intended for use with Shiden Actor.
 
 ### ShidenBlueprintLibrary
 
-|Function Name|Details|
+|関数名|詳細|
 |-|-|
-|IsAutoTextMode|Returns whether auto mode is enabled.|
-|SetAutoTextMode|Toggles auto mode.|
-|GetOrLoadAsset|Gets an asset from a path and loads it if necessary.<br>Primarily intended to be called within commands.|
-|UnloadAssets|Disposes of loaded assets.|
-|MakeErrorMessage|Creates an error message.<br>Primarily intended to be called within commands.|
-|AddBacklogItem|Adds a BacklogItem to the Backlog.|
-|UpdateBacklogItem|Updates the content of a BacklogItem.|
-|GetBacklogItems|Gets the current Backlog.|
-|ClearBacklogItems|Clears the Backlog content.|
-|GetShidenTextTypes|Gets the list of TextTypes.|
-|ClearAllCache|Deletes all Shiden-related cache.|
+|IsAutoTextMode|オートモードかどうかを返します。|
+|SetAutoTextMode|オートモードの切り替えを行います。|
+|GetOrLoadAsset|パスからアセットを取得し、必要があれば読み込みます。<br>主にコマンドの中で呼ぶことを想定しています。|
+|UnloadAssets|ロード済みのアセットを破棄します。|
+|MakeErrorMessage|エラーメッセージを作成します。<br>主にコマンドの中で呼ぶことを想定しています。|
+|AddBacklogItem|Backlog に BacklogItem を追加します。|
+|UpdateBacklogItem|BacklogItem の内容を更新します。|
+|GetBacklogItems|現在の Backlog を取得します。|
+|ClearBacklogItems|Backlog の内容を消去します。|
+|GetShidenTextTypes|TextType の一覧を取得します。|
+|ClearAllCache|Shiden 関連のすべてのキャッシュを削除します。|
 
 ### ShidenSaveBlueprintLibrary
 
-|Function Name|Details|
+|関数名|詳細|
 |-|-|
-|ConvertSaveTextureToTexture2D|Converts FShidenSaveTexture to Texture2D.|
-|SaveUserData|Saves to a user slot.<br>Thumbnail and SlotMetadata contain information to be displayed on the save screen.|
-|SaveSystemData|Performs a system save.|
-|AcquireSaveSlots|Gets save slot information.|
-|LoadUserData|Loads save data from a user slot.|
-|GetLatestUserSaveSlotName|Gets the slot name of the most recent user slot.|
-|LoadSystemData|Loads system save data.|
-|DeleteUserData|Deletes user save data.|
-|DeleteSystemData|Deletes system save data.|
-|DoesAnyUserDataExist|Returns whether one or more user slot saves exist.|
-|DoesUserDataExist|Returns whether a save exists in the specified user slot.|
-|DoesSystemDataExist|Returns whether system save data exists.|
-|ClearLoadedSystemData|Discards loaded system save data.|
-|ClearLoadedUserData|Discards loaded user save data.|
+|ConvertSaveTextureToTexture2D|FShidenSaveTexture を Texture2D に変換します。|
+|SaveUserData|ユーザスロットにセーブをします。<br>Thumbnail、SlotMetadata には主にセーブ画面に表示したい情報を入れます。|
+|SaveSystemData|システムセーブをします。|
+|AcquireSaveSlots|セーブスロットの情報を取得します。|
+|LoadUserData|ユーザスロットからセーブデータをロードをします。|
+|GetLatestUserSaveSlotName|最新のユーザースロットのスロット名を取得します。|
+|LoadSystemData|システムセーブデータをロードします。|
+|DeleteUserData|ユーザセーブを削除します。|
+|DeleteSystemData|システムセーブを削除します。|
+|DoesAnyUserDataExist|ユーザスロットのセーブが1つ以上存在するかどうかを返します。|
+|DoesUserDataExist|指定したユーザスロットのセーブが存在するかどうかを返します。|
+|DoesSystemDataExist|システムセーブが存在するかどうかを返します。|
+|ClearLoadedSystemData|読み込んだシステムセーブデータを破棄します。|
+|ClearLoadedUserData|読み込んだユーザセーブデータを破棄します。|
 
 ### ShidenScenarioBlueprintLibrary
 
-|Function Name|Details|
+|関数名|詳細|
 |-|-|
-|IsScenarioPlaying|Returns whether a scenario is currently playing.|
-|SetCurrentScenarioIndex|Specifies which line to execute in the specified process.<br>Primarily intended to be called within commands.|
-|RequestCancelScenario|Requests to stop the specified process.|
-|RequestCancelScenarioAll|Requests to stop all processes.|
-|IsCancelRequested|Returns whether a stop has been requested for the specified process.|
-|MarkAsRead|Marks the current line of the scenario as read.<br>Primarily intended to be called within commands.|
-|IsRead|Determines whether the current line has been read.|
-|CanSkipCommand|Returns whether the current line can be skipped.<br>Determined by whether the command running in the Default process has been read.|
-|RegisterScenarioProperty|Adds a property to Scenario Property.|
-|RemoveScenarioProperty|Removes a property from Scenario Property.|
-|ClearAllScenarioProperties|Removes all Scenario Properties.|
-|ClearScenarioProperty|Removes all Scenario Properties for a specific command.|
+|IsScenarioPlaying|シナリオが再生中かどうかを返します。|
+|SetCurrentScenarioIndex|指定したプロセスで実行する行を指定します。<br>主にコマンドの中で呼ぶことを想定しています。|
+|RequestCancelScenario|指定したプロセスの停止を要求します。|
+|RequestCancelScenarioAll|すべてのプロセスの停止を要求します。|
+|IsCancelRequested|指定したプロセスについて停止が要求されているかどうかを返します。|
+|MarkAsRead|シナリオの現在の行を既読にします。<br>主にコマンドの中で呼ぶことを想定しています。|
+|IsRead|現在の行が既読かどうかを判定します。|
+|CanSkipCommand|現在の行がスキップ可能かどうかを返します。<br>Default プロセスで実行しているコマンドが既読かどうかで判定されます。|
+|RegisterScenarioProperty|Scenario Property にプロパティを追加します。|
+|RemoveScenarioProperty|Scenario Property からプロパティを削除します。|
+|ClearAllScenarioProperties|すべての Scenario Property を削除します。|
+|ClearScenarioProperty|特定のコマンドの Scenario Property をすべて削除します。|
 
-### Variable Operations
+### 変数操作
 
-|Function Name|Details|
+|関数名|詳細|
 |-|-|
-|UpdateUserBoolean|Updates a boolean type UserVariable.|
-|UpdateUserInteger|Updates an integer type UserVariable.|
-|UpdateUserFloat|Updates a float type UserVariable.|
-|UpdateUserString|Updates a string type UserVariable.|
-|UpdateUserVector2|Updates a vector2 type UserVariable.|
-|UpdateUserVector3|Updates a vector3 type UserVariable.|
-|GetUserVariableNames|Gets the names of all UserVariables.|
-|UserVariableNum|Gets the number of UserVariable types.|
-|FindUserVariableDefinition|Gets the definition of a UserVariable.|
-|ResetUserVariable|Changes a UserVariable's value to its default.|
-|FindUserVariable|Gets a UserVariable.|
-|ResetUserVariables|Changes all UserVariable values to their defaults.|
-|FindUserVariableAsString|Gets a UserVariable and converts it to a string.|
-|UpdateSystemBoolean|Updates a boolean type SystemVariable.|
-|UpdateSystemInteger|Updates an integer type SystemVariable.|
-|UpdateSystemFloat|Updates a float type SystemVariable.|
-|UpdateSystemString|Updates a string type SystemVariable.|
-|UpdateSystemVector2|Updates a vector2 type SystemVariable.|
-|UpdateSystemVector3|Updates a vector3 type SystemVariable.|
-|FindSystemVariableDefinition|Gets the definition of a SystemVariable.|
-|ResetSystemVariable|Changes a SystemVariable's value to its default.|
-|GetSystemVariableNames|Gets the names of all SystemVariables.|
-|SystemVariableNum|Gets the number of SystemVariable types.|
-|FindSystemVariable|Gets a SystemVariable.|
-|ResetSystemVariables|Changes all SystemVariable values to their defaults.|
-|FindSystemVariableAsString|Gets a SystemVariable and converts it to a string.|
-|InitLocalVariable|Initializes a LocalVariable for the specified scenario in the specified process.|
-|UpdateLocalBoolean|Updates a boolean type LocalVariable.|
-|UpdateLocalInteger|Updates an integer type LocalVariable.|
-|UpdateLocalFloat|Updates a float type LocalVariable.|
-|UpdateLocalString|Updates a string type LocalVariable.|
-|UpdateLocalVector2|Updates a vector2 type LocalVariable.|
-|UpdateLocalVector3|Updates a vector3 type LocalVariable.|
-|FindLocalVariableDefinition|Gets the definition of a LocalVariable.|
-|FindLocalVariable|Gets a LocalVariable.|
-|ResetLocalVariable|Changes a LocalVariable's value to its default.|
-|RemoveLocalVariablesInCurrentScope|Removes LocalVariable values in the current scope.|
-|RemoveLocalVariablesInProcess|Removes LocalVariable values in the specified process.|
-|ResetAllLocalVariables|Changes all LocalVariable values to their defaults.|
-|UpdatePredefinedSystemVariableByString|Updates a PredefinedSystemVariable using a string.|
-|FindPredefinedSystemVariableAsString|Gets a PredefinedSystemVariable and converts it to a string.|
-|SetMasterVolume|Changes the master volume.|
-|SetBgmVolume|Changes the BGM volume.|
-|SetSeVolume|Changes the SE volume.|
-|SetVoiceVolume|Changes the Voice volume.|
-|InitPredefinedSystemVariables|Changes PredefinedSystemVariable values to their defaults.|
-|GetPredefinedSystemVariable|Gets a PredefinedSystemVariable.|
-|FindPredefinedSystemVariableDefinition|Gets the definition of a PredefinedSystemVariable.|
+|UpdateUserBoolean|boolean 型の UserVariable を更新します。|
+|UpdateUserInteger|integer 型の UserVariable を更新します。|
+|UpdateUserFloat|float 型の UserVariable を更新します。|
+|UpdateUserString|string 型の UserVariable を更新します。|
+|UpdateUserVector2|vector2 型の UserVariable を更新します。|
+|UpdateUserVector3|vector3 型の UserVariable を更新します。|
+|GetUserVariableNames|すべての UserVariable の名前を取得します。|
+|UserVariableNum|UserVariable の種類の数を取得します。|
+|FindUserVariableDefinition|UserVariable の定義を取得します。|
+|ResetUserVariable|UserVariable の値をデフォルト値に変更します。|
+|FindUserVariable|UserVariable を取得します。|
+|ResetUserVariables|すべての UserVariable の値をデフォルト値に変更します。|
+|FindUserVariableAsString|UserVariable を取得し文字列に変換します。|
+|UpdateSystemBoolean|boolean 型の SystemVariable を更新します。|
+|UpdateSystemInteger|integer 型の SystemVariable を更新します。|
+|UpdateSystemFloat|float 型の SystemVariable を更新します。|
+|UpdateSystemString|string 型の SystemVariable を更新します。|
+|UpdateSystemVector2|vector2 型の SystemVariable を更新します。|
+|UpdateSystemVector3|vector3 型の SystemVariable を更新します。|
+|FindSystemVariableDefinition|SystemVariable の定義を取得します。|
+|ResetSystemVariable|SystemVariable の値をデフォルト値に変更します。|
+|GetSystemVariableNames|すべての SystemVariable の名前を取得します。|
+|SystemVariableNum|SystemVariable の種類の数を取得します。|
+|FindSystemVariable|SystemVariable を取得します。|
+|ResetSystemVariables|すべての SystemVariable の値をデフォルト値に変更します。|
+|FindSystemVariableAsString|SystemVariable を取得し文字列に変換します。|
+|InitLocalVariable|指定したプロセスにおいて、指定したシナリオの LocalVariable を初期化します。|
+|UpdateLocalBoolean|boolean 型の LocalVariable を更新します。|
+|UpdateLocalInteger|integer 型の LocalVariable を更新します。|
+|UpdateLocalFloat|float 型の LocalVariable を更新します。|
+|UpdateLocalString|string 型の LocalVariable を更新します。|
+|UpdateLocalVector2|vector2 型の LocalVariable を更新します。|
+|UpdateLocalVector3|vector3 型の LocalVariable を更新します。|
+|FindLocalVariableDefinition|LocalVariable の定義を取得します。|
+|FindLocalVariable|LocalVariable を取得します。|
+|ResetLocalVariable|LocalVariable の値をデフォルト値に変更します。|
+|RemoveLocalVariablesInCurrentScope|現在のスコープにある LocalVariable の値を削除します。|
+|RemoveLocalVariablesInProcess|指定したプロセスにある LocalVariable の値を削除します。|
+|ResetAllLocalVariables|すべての LocalVariable の値をデフォルト値に変更します。|
+|UpdatePredefinedSystemVariableByString|PredefinedSystemVariable を文字列で更新します。|
+|FindPredefinedSystemVariableAsString|PredefinedSystemVariable を取得し文字列に変換します。|
+|SetMasterVolume|マスターボリュームを変更します。|
+|SetBgmVolume|BGM ボリュームを変更します。|
+|SetSeVolume|SE ボリュームを変更します。|
+|SetVoiceVolume|Voice ボリュームを変更します。|
+|InitPredefinedSystemVariables|PredefinedSystemVariable の値をデフォルト値に変更します。|
+|GetPredefinedSystemVariable|PredefinedSystemVariable を取得します。|
+|FindPredefinedSystemVariableDefinition|PredefinedSystemVariable の定義を取得します。|
 
 ## K2Node
 
-|Function Name|Details|
+|関数名|詳細|
 |-|-|
-|GetCommandArguments|Gets command arguments.|
+|GetCommandArguments|コマンドの引数を取得します。|
 
 ## ScenarioManager
 
-All of these are intended to be called within commands or hook functions.
+すべてコマンドまたはフック関数の中で呼ぶことを想定しています。
 
-|Function Name|Details|
+|関数名|詳細|
 |-|-|
-|FindShidenDigitalInput|Gets input values.|
-|PlaySound|Plays 2D sound.|
-|StopSound|Stops 2D sound.<br>Cannot be used for SE.|
-|StopVoices|Stops all playing voice audio.|
-|AdjustBgmVolume|Changes the volume of currently playing BGM.|
-|PauseAllSounds|Pauses or resumes all sounds.|
-|PlayForceFeedback|Vibrates the controller or smartphone.|
+|FindShidenDigitalInput|入力値を取得します。|
+|PlaySound|2Dサウンドを再生します。|
+|StopSound|2Dサウンドを停止します。<br>SEに対しては使用できません。|
+|StopVoices|再生されている音声をすべて止めます。|
+|AdjustBgmVolume|再生中のBGMの音量を変更します。|
+|PauseAllSounds|すべてのサウンドを一時停止もしくは再開します。|
+|PlayForceFeedback|コントローラまたはスマホを振動させます。|
 
 ## ShidenWidget
 
-|Function Name|Details|
+|関数名|詳細|
 |-|-|
-|CaptureScreenToTexture2D|Captures the current state of the widget.|
-|SaveGame|Saves current progress with a specified thumbnail.|
-|SaveGameWithScreenCapture|Saves current progress.|
-|StartFade|Starts a fade effect.<br>Owner process name must be included to prevent multiple processes from operating on the same layer.<br>As process existence is not checked, specify any name when calling from outside commands.|
-|IsFadeCompleted|Returns whether the fade process is completed for the specified layer.|
-|ClearAllFade|Removes all Shiden Fade Widgets generated by fade processing.|
-|FindTextWidget|Gets a TextWidget.|
-|ClearAllTexts|Clears the text of all TextWidgets.|
-|FindImage|Gets an Image.|
-|ClearAllImages|Clears all Images.|
-|StartImageFade|Starts image fade processing.<br>Owner process name must be included to prevent multiple processes from operating on the same Image.<br>As process existence is not checked, specify any name when calling from outside commands.|
-|IsImageFadeCompleted|Returns whether the fade process is completed for the specified Image.|
-|SetOptions|Sets options.|
-|GetSelectedOption|Gets the selected option.<br>Returns -1 if nothing is selected.|
-|IsOptionSelected|Returns whether an option has been selected.|
-|PlayMedia|Plays media.|
-|IsMediaCompleted|Returns whether media playback is completed.|
-|CollapseMedia|Hides media display.|
-|OpenMediaPauseMenu|Pauses media and displays the pause menu.|
-|FindRetainerBox|Gets a RetainerBox.|
-|MakeMaterialParamsKey|Generates a key to get parameters for specific operations from management parameters (RetainerBoxMaterialParams, ImageMaterialParams) contained in Shiden Widget.|
-|StartImageMaterialScalarChange|Starts changing Image material parameters.<br>Owner process name must be included to prevent multiple processes from operating on the same Image.<br>As process existence is not checked, specify any name when calling from outside commands.|
-|IsImageMaterialParameterChangeCompleted|Returns whether Image material parameter changes are completed.|
-|StartRetainerBoxMaterialScalarChange|Starts changing RetainerBox material parameters.<br>Owner process name must be included to prevent multiple processes from operating on the same RetainerBox.<br>As process existence is not checked, specify any name when calling from outside commands.|
-|IsRetainerBoxMaterialParameterChangeCompleted|Returns whether RetainerBox material parameter changes are completed.|
-|StartCanvasPanelSlotMove|Starts moving a CanvasPanelSlot.<br>Owner process name must be included to prevent multiple processes from operating on the same CanvasPanelSlot.<br>As process existence is not checked, specify any name when calling from outside commands.|
-|IsCanvasPanelMoveSlotCompleted|Returns whether CanvasPanelSlot movement is completed.|
-|FindCanvasPanelSlot|Gets a CanvasPanelSlot.|
-|FindAnimation|Gets a WidgetAnimation.|
-|ResetAllAnimations|Resets all WidgetAnimations to their initial state.|
-|SetInputModeTextInput|Changes to an InputMode suitable for text input.|
-|SetInputModeOptionSelection|Changes to an InputMode suitable for option selection.|
-|SetInputModeGameAndUI|Changes InputMode to GameAndUI.|
-|IsTextSubmitted|Returns whether text input in TextWidget has been submitted.|
-|GetTextInput|Gets text entered in text input.|
-|SanitizeInput|Removes invalid characters from text input.|
-|IsSkipPressed|Returns whether the skip button on the Widget is being pressed.|
-|GetVisibilityByName|Gets the visibility of the current Widget.|
-|SetVisibilityByName|Changes Widget visibility.|
-|IsMenuOpen|Determines whether a menu is open.|
-|UpdateWidgetCache|Reloads all Widgets contained in ShidenWidget.|
-|UpdateAllWidgetAnimations|Reloads all WidgetAnimations contained in ShidenWidget.|
+|CaptureScreenToTexture2D|現在のウィジェットの状態をキャプチャします。|
+|SaveGame|サムネイルを指定して現在の進行状況を保存します。|
+|SaveGameWithScreenCapture|現在の進行状況を保存します。|
+|StartFade|Fade を開始します。<br>複数プロセスからの同一レイヤーへの操作を禁止するために Owner のプロセス名を入れる必要があります。<br>プロセスの存在チェックは行われないため、コマンド以外から呼ぶ場合は適当な名前を指定してください。|
+|IsFadeCompleted|指定したレイヤーのフェード処理が完了したかどうかを返します。|
+|ClearAllFade|フェード処理によって生成された Shiden Fade Widget をすべて削除します。|
+|FindTextWidget|TextWidgetを取得します。|
+|ClearAllTexts|すべてのTextWidgetのテキストを空にします。|
+|FindImage|Imageを取得します。|
+|ClearAllImages|すべてのImageの画像を空にします。|
+|StartImageFade|Image のフェード処理を開始します。<br>複数プロセスからの同一 Image への操作を禁止するために Owner のプロセス名を入れる必要があります。<br>プロセスの存在チェックは行われないため、コマンド以外から呼ぶ場合は適当な名前を指定してください。|
+|IsImageFadeCompleted|指定した Image のフェード処理が完了したかどうかを返します。|
+|SetOptions|選択肢をセットします。|
+|GetSelectedOption|選んだ選択肢を取得します。<br>未選択の場合は-1が返ります。|
+|IsOptionSelected|選択肢を選択済みかどうかを返します。|
+|PlayMedia|映像を再生します。|
+|IsMediaCompleted|映像の再生が完了したかどうかを返します。|
+|CollapseMedia|映像の表示を消します。|
+|OpenMediaPauseMenu|映像を一時停止してポーズメニューを表示します。|
+|FindRetainerBox|RetainerBoxを取得します。|
+|MakeMaterialParamsKey|Shiden Widget に含まれる管理パラメータ(RetainerBoxMaterialParams、ImageMaterialParams)から特定の操作のパラメータを取得するためのキーを生成します。|
+|StartImageMaterialScalarChange|Image のマテリアルのパラメータ変更を開始します。<br>複数プロセスからの同一 Image への操作を禁止するために Owner のプロセス名を入れる必要があります。<br>プロセスの存在チェックは行われないため、コマンド以外から呼ぶ場合は適当な名前を指定してください。|
+|IsImageMaterialParameterChangeCompleted|Image のマテリアルのパラメータ変更が完了したかどうかを返します。|
+|StartRetainerBoxMaterialScalarChange|RetainerBox のマテリアルのパラメータ変更を開始します。<br>複数プロセスからの同一 RetainerBox への操作を禁止するために Owner のプロセス名を入れる必要があります。<br>プロセスの存在チェックは行われないため、コマンド以外から呼ぶ場合は適当な名前を指定してください。|
+|IsRetainerBoxMaterialParameterChangeCompleted|RetainerBox のマテリアルのパラメータ変更が完了したかどうかを返します。|
+|StartCanvasPanelSlotMove|CanvasPanelSlot の移動を開始します。<br>複数プロセスからの同一 CanvasPanelSlot への操作を禁止するために Owner のプロセス名を入れる必要があります。<br>プロセスの存在チェックは行われないため、コマンド以外から呼ぶ場合は適当な名前を指定してください。|
+|IsCanvasPanelMoveSlotCompleted|CanvasPanelSlot の移動が完了したかどうかを返します。|
+|FindCanvasPanelSlot|CanvasPanelSlotを取得します。|
+|FindAnimation|WidgetAnimationを取得します。|
+|ResetAllAnimations|すべての WidgetAnimationを初期状態に戻します。|
+|SetInputModeTextInput|テキスト入力に適した InputMode に変更します。|
+|SetInputModeOptionSelection|選択肢表示に適した InputMode に変更します。|
+|SetInputModeGameAndUI|InputMode を GameAndUI に変更します。|
+|IsTextSubmitted|TextWidget に入力されたテキストが Submit されたかどうかを返します。|
+|GetTextInput|テキスト入力に入力されたテキストを取得します。|
+|SanitizeInput|テキスト入力に入力されたテキストから入力不可の文字を取り除きます。|
+|IsSkipPressed|Widget 上のスキップボタンが押されている状態かどうかを返します。|
+|GetVisibilityByName|現在の Widget の可視性を取得します。|
+|SetVisibilityByName|Widget の可視性を変更します。|
+|IsMenuOpen|メニューが開かれているかどうかを判定します。|
+|UpdateWidgetCache|ShidenWidget に含まれる全ての Widget を再読み込みします。|
+|UpdateAllWidgetAnimations|ShidenWidget に含まれる全ての WidgetAnimation を再読み込みします。|
 
 ### ShidenTextWidget
 
-|Function Name|Details|
+|関数名|詳細|
 |-|-|
-|GetAllFullText|Gets the text for all Text Types.|
-|GetFullText|Gets the text for the specified Text Type.<br>Gets the full text even if only part of it is currently displayed.|
-|GetCurrentText|Gets the currently displayed text for the specified Text Type.|
-|OpenWindow|Opens the TextWidget.|
-|CloseWindow|Closes the TextWidget.|
-|SetText|Sets text for the specified Text Type.<br>Length specifies how many characters to display.|
-|ClearText|Clears the text set for the specified Text Type.|
-|ClearAllTexts|Clears text for all Text Types.|
-|PreviewTexts|Sets text for the specified Text Type.<br>Called instead of SetText during preview.|
+|GetAllFullText|すべての Text Type のテキストを取得します。|
+|GetFullText|指定された Text Type のテキストを取得します。<br>現在一部のテキストのみ表示している場合であっても全文を取得します。|
+|GetCurrentText|指定された Text Type の現在表示中のテキストを取得します。|
+|OpenWindow|TextWidget を開きます。|
+|CloseWindow|TextWidget を閉じます。|
+|SetText|指定された Text Type にテキストをセットします。<br>Length には何文字目まで表示するかを指定します。|
+|ClearText|指定された Text Type にセットされたテキストをクリアします。|
+|ClearAllTexts|すべての Text Type のテキストをクリアします。|
+|PreviewTexts|指定された Text Type にテキストをセットします。<br>プレビューにおいて SetText のかわりに呼ばれます。|
