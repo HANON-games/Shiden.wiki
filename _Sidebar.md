@@ -12,7 +12,7 @@
   * [[11. Blueprint API|Blueprint API]]
   * [[12. エディタの拡張|エディタの拡張]]
   * [[99. クレジット|クレジット]]
-* [English](https://github.com/HANON-games/Shiden/wiki/Home-En)
+* [English](https://github.com/HANON-games/Shiden/wiki/Home-(en))
   * [[01. Basic Usage|Basic Usage]]
   * [[02. Command List|Command List]]
   * [[03. Variables|Variables]]
