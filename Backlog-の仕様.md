@@ -21,7 +21,7 @@ Text コマンドでは操作対象の Text Widget に含まれる、
 Text Type ごとのテキストが AdditionalProperties に格納されます。  
 Key は Text Type、Value はその Text Type のテキスト内容です。
 
-Text Widget の詳細は [04.Widgetの編集](https://github.com/HANON-games/Shiden/wiki/04.-Widget-%E3%81%AE%E7%B7%A8%E9%9B%86#text-widget) をご覧ください。
+Text Widget の詳細は [04.Widgetの編集](https://github.com/HANON-games/Shiden/wiki/Widget-%E3%81%AE%E7%B7%A8%E9%9B%86#text-widget) をご覧ください。
 
 ### Options コマンド
 
