@@ -119,8 +119,8 @@ These are macros intended for use with Shiden Actor.
 |UpdatePredefinedSystemVariableByString|Updates a PredefinedSystemVariable using a string.|
 |FindPredefinedSystemVariableAsString|Gets a PredefinedSystemVariable and converts it to a string.|
 |SetMasterVolume|Changes the master volume.|
-|SetBgmVolume|Changes the BGM volume.|
-|SetSeVolume|Changes the SE volume.|
+|SetBGMVolume|Changes the BGM volume.|
+|SetSEVolume|Changes the SE volume.|
 |SetVoiceVolume|Changes the Voice volume.|
 |InitPredefinedSystemVariables|Changes PredefinedSystemVariable values to their defaults.|
 |GetPredefinedSystemVariable|Gets a PredefinedSystemVariable.|
@@ -142,7 +142,7 @@ All of these are intended to be called within commands or hook functions.
 |PlaySound|Plays 2D sound.|
 |StopSound|Stops 2D sound.<br>Cannot be used for SE.|
 |StopVoices|Stops all playing voice audio.|
-|AdjustBgmVolume|Changes the volume of currently playing BGM.|
+|AdjustBGMVolume|Changes the volume of currently playing BGM.|
 |PauseAllSounds|Pauses or resumes all sounds.|
 |PlayForceFeedback|Vibrates the controller or smartphone.|
 

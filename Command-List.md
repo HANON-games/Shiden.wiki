@@ -63,7 +63,7 @@ For SlateBrush created from materials, since fade doesn't work, please adjust tr
 This command plays audio sources.<br>
 There are three types of Sound:<br>
 Note that SoundCue used in this command must have appropriate sound class specified.<br>
-For example, with default settings, SoundCue for BGM must have SC_ShidenBgm specified.
+For example, with default settings, SoundCue for BGM must have SC_ShidenBGM specified.
 
 |Name|Function|
 |-|-|
@@ -90,7 +90,7 @@ Start Time value doesn't seem to be reflected for MetaSound Source.
 |WaitForFadeCompletion|Waits for fade completion.|
 |WaitForSoundCompletion|Waits for sound completion. Note: This will cause an error if the specified SoundCue is set to loop.|
 
-## AdjustBgmVolume Command
+## AdjustBGMVolume Command
 
 This command adjusts the volume of currently playing BGM.
 

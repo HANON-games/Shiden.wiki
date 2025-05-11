@@ -119,8 +119,8 @@ Shiden Actor で使用することを想定したマクロです。
 |UpdatePredefinedSystemVariableByString|PredefinedSystemVariable を文字列で更新します。|
 |FindPredefinedSystemVariableAsString|PredefinedSystemVariable を取得し文字列に変換します。|
 |SetMasterVolume|マスターボリュームを変更します。|
-|SetBgmVolume|BGM ボリュームを変更します。|
-|SetSeVolume|SE ボリュームを変更します。|
+|SetBGMVolume|BGM ボリュームを変更します。|
+|SetSEVolume|SE ボリュームを変更します。|
 |SetVoiceVolume|Voice ボリュームを変更します。|
 |InitPredefinedSystemVariables|PredefinedSystemVariable の値をデフォルト値に変更します。|
 |GetPredefinedSystemVariable|PredefinedSystemVariable を取得します。|
@@ -142,7 +142,7 @@ Shiden Actor で使用することを想定したマクロです。
 |PlaySound|2Dサウンドを再生します。|
 |StopSound|2Dサウンドを停止します。<br>SEに対しては使用できません。|
 |StopVoices|再生されている音声をすべて止めます。|
-|AdjustBgmVolume|再生中のBGMの音量を変更します。|
+|AdjustBGMVolume|再生中のBGMの音量を変更します。|
 |PauseAllSounds|すべてのサウンドを一時停止もしくは再開します。|
 |PlayForceFeedback|コントローラまたはスマホを振動させます。|
 

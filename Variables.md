@@ -57,8 +57,8 @@ PredefinedSystemVariable stores system variables that may be changed in-game.
 |-|-|
 |SkipSpeedRate|Specifies the playback speed during conversation skip.|
 |MasterVolume|Sets the master volume.|
-|BgmVolume|Sets the BGM volume.|
-|SeVolume|Sets the SE volume.|
+|BGMVolume|Sets the BGM volume.|
+|SEVolume|Sets the SE volume.|
 |VoiceVolume|Sets the voice volume.|
 |LanguageIndex|Specifies the language setting as a number.<br>0 corresponds to the default language, 1 to language 2, and so on.|
 |CharacterWaitTime|Specifies the text speed per character.|

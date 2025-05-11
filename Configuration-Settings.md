@@ -7,8 +7,8 @@ The following items can be configured:
 |Item Name|Details|
 |-|-|
 |MasterSoundClass|Specifies the master sound class.|
-|BgmSoundClass|Specifies the BGM sound class. SoundCues that use this class or its child classes as their sound class are treated as BGM in Shiden.|
-|SeSoundClass|Specifies the SE sound class. SoundCues that use this class or its child classes as their sound class are treated as SE in Shiden.|
+|BGMSoundClass|Specifies the BGM sound class. SoundCues that use this class or its child classes as their sound class are treated as BGM in Shiden.|
+|SESoundClass|Specifies the SE sound class. SoundCues that use this class or its child classes as their sound class are treated as SE in Shiden.|
 |VoiceSoundClass|Specifies the Voice sound class. SoundCues that use this class or its child classes as their sound class are treated as Voice in Shiden.|
 |SoundClassMix|Specifies the SoundClassMix used in Shiden.|
 |ScenarioPaths|Contains pairs of scenario IDs and paths.<br>Used for scenario loading and read status management.<br>As this value is auto-generated, it cannot be edited.|
