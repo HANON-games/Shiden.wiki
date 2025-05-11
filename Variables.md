@@ -26,6 +26,18 @@ There are 7 variable data types:
 AssetPath type is an alias of String type.  
 Internally, it is treated as a String.
 
+## AssetPath Types
+
+AssetPath type has the following types.
+If it is Any, any asset can be specified.
+
+- Any
+- SlateBrush
+- SoundBase
+- MediaSource
+- Texture
+- ForceFeedbackEffect
+
 ## Modifying Variables
 
 Variables can be modified using the following commands:
@@ -53,6 +65,9 @@ PredefinedSystemVariable stores system variables that may be changed in-game.
 |AutoModeWaitTime|In auto mode, specifies how many seconds to wait after displaying text before moving to the next command.|
 |ShouldWaitForVoiceInAutoMode|Specifies whether to wait for voice playback to finish after displaying text in auto mode.|
 |VoiceStopCondition|Specifies voice stop settings. Can automatically stop the previous voice when advancing dialogue or when the next voice plays.|
+|TextBlipTriggerMode|Specifies whether to play the blip sound at a fixed character interval or a fixed time interval when the text command has a blip sound specified.|
+|BlipIntervalSeconds|Specifies the interval in seconds for playing the blip sound when TextBlipTriggerMode is set to TimeInterval.|
+|BlipIntervalCharacters|Specifies the interval in characters for playing the blip sound when TextBlipTriggerMode is set to CharacterInterval.|
 |SkipCondition|Specifies the conditions under which text can be skipped.|
 |ClickWaitingGlyph|Specifies the click waiting glyph.|
 |PlatformName|Contains the platform name. This value is automatically updated.|

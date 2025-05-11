@@ -24,6 +24,7 @@ You can also use special characters like `&lt;` and `&gt;`.
 |InstantTextDisplay|Displays the text immediately.|
 |Voice|Specifies the voice to play alongside the text.|
 |VoiceTrackId|Specifies the voice track ID.|
+|TextBlip|Specifies the blip sound.|
 |DisableAutoStopPreviousVoices|Even if the setting to stop previous voice during dialogue advancement or voice playback is enabled,<br>this prevents stopping the previous voice playback.<br>Used when you want to overlap voices.|
 |ContinueFromThePreviousText|If enabled, appends the text to existing content in the specified slot.|
 |Language 2|Text to display in the second language|
