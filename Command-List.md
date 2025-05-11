@@ -12,7 +12,8 @@ Variable prefixes are as follows:
 - `{ Predefined::variable_name }` PredefinedSystemVariable
 
 Voice track ID will be 0.<br>
-You can add a wait time before showing the next character by writing `<w time="1.0" />`.
+You can add a wait time before showing the next character by writing `<wait time="1.0"/>`.<br>
+You can also use special characters like `&lt;` and `&gt;`.
 
 |Parameter Name|Details|
 |-|-|
