@@ -92,7 +92,8 @@ Start Time value doesn't seem to be reflected for MetaSound Source.
 
 ## AdjustBGMVolume Command
 
-This command adjusts the volume of currently playing BGM.
+This command adjusts the volume of currently playing BGM.<br>
+If the volume is set to 0, it stops the BGM.
 
 |Parameter Name|Details|
 |-|-|
@@ -104,18 +105,19 @@ This command adjusts the volume of currently playing BGM.
 
 ## Options Command
 
-This command displays choices.
+This command displays option.
 
 |Parameter Name|Details|
 |-|-|
-|Choice 1|Content to display for choice 1.|
-|Choice 2|Content to display for choice 2.|
-|Choice 3|Content to display for choice 3.|
-|Choice 4|Content to display for choice 4.|
-|Choice 5|Content to display for choice 5.|
+|Option 1|Content to display for option 1.|
+|Option 2|Content to display for option 2.|
+|Option 3|Content to display for option 3.|
+|Option 4|Content to display for option 4.|
+|Option 5|Content to display for option 5.|
 |DestinationVariableKind|Specifies the type of variable to store the selection result.|
 |DestinationVariableName|Specifies the name of the variable to store the selection result.<br>After a choice is made, this variable will be assigned a value from 0-4 based on the selected choice.|
 |HideTextLayer|Hides the text layer while choices are displayed.|
+|Language 2 Option 1 ~ Language 10 Option 5 |Content to display for option 1 in the 2nd ~ 10th language.<br>Language 2 Option 1 corresponds to the second language of Option 1, Language 2 Option 2 corresponds to the second language of Option 2, and so on.|
 
 ## TextInput Command
 

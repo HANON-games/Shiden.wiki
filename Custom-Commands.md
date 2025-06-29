@@ -80,7 +80,8 @@ Shiden has functionality for saving and restoring state.
 
 ### Saving State
 
-Use RegisterScenarioProperty to save the current state.<br>
+Use RegisterScenarioProperty, RegisterScenarioPropertyFromArray, or RegisterScenarioPropertyFromMap to save the current state.<br>
+You can save strings, string arrays, or string maps in ScenarioProperties.<br>
 Assign your own command name to CommandName.<br>
 You can set any values for Key and Value.
 

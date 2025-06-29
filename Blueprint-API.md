@@ -43,23 +43,31 @@ Shiden Actor で使用することを想定したマクロです。
 |-|-|
 |ConvertSaveTextureToTexture2D|FShidenSaveTexture を Texture2D に変換します。|
 |SaveUserData|ユーザスロットにセーブをします。<br>Thumbnail、SlotMetadata には主にセーブ画面に表示したい情報を入れます。|
-|SaveSystemData|システムセーブをします。|
+|SaveSystemData|ユーザ定義のシステムセーブをします。|
+|SavePredefinedSystemData|事前定義のシステムセーブをします。|
 |AcquireSaveSlots|セーブスロットの情報を取得します。|
 |LoadUserData|ユーザスロットからセーブデータをロードをします。|
 |GetLatestUserSaveSlotName|最新のユーザースロットのスロット名を取得します。|
-|LoadSystemData|システムセーブデータをロードします。|
+|LoadSystemData|ユーザ定義のシステムセーブをロードします。|
+|LoadPredefinedSystemData|事前定義のシステムセーブをロードします。|
 |DeleteUserData|ユーザセーブを削除します。|
-|DeleteSystemData|システムセーブを削除します。|
+|DeleteSystemData|ユーザ定義のシステムセーブを削除します。|
+|DeletePredefinedSystemData|事前定義のシステムセーブを削除します。|
 |DoesAnyUserDataExist|ユーザスロットのセーブが1つ以上存在するかどうかを返します。|
 |DoesUserDataExist|指定したユーザスロットのセーブが存在するかどうかを返します。|
-|DoesSystemDataExist|システムセーブが存在するかどうかを返します。|
-|ClearLoadedSystemData|読み込んだシステムセーブデータを破棄します。|
+|DoesSystemDataExist|ユーザ定義のシステムセーブが存在するかどうかを返します。|
+|DoesPredefinedSystemDataExist|事前定義のシステムセーブが存在するかどうかを返します。|
+|ClearLoadedSystemData|読み込んだユーザ定義のシステムセーブデータを破棄します。|
+|ClearLoadedPredefinedSystemData|読み込んだ事前定義のシステムセーブデータを破棄します。|
 |ClearLoadedUserData|読み込んだユーザセーブデータを破棄します。|
 
 ### ShidenScenarioBlueprintLibrary
 
 |関数名|詳細|
 |-|-|
+|ConvertToStringArray|ScenarioProperty の値を文字列の配列に変換します。|
+|ConvertToStringMap|ScenarioProperty の値を文字列の Map に変換します。|
+|GetValueAsString|ScenarioProperty の値を文字列に変換します。|
 |IsScenarioPlaying|シナリオが再生中かどうかを返します。|
 |SetCurrentScenarioIndex|指定したプロセスで実行する行を指定します。<br>主にコマンドの中で呼ぶことを想定しています。|
 |RequestCancelScenario|指定したプロセスの停止を要求します。|
@@ -68,10 +76,13 @@ Shiden Actor で使用することを想定したマクロです。
 |MarkAsRead|シナリオの現在の行を既読にします。<br>主にコマンドの中で呼ぶことを想定しています。|
 |IsRead|現在の行が既読かどうかを判定します。|
 |CanSkipCommand|現在の行がスキップ可能かどうかを返します。<br>Default プロセスで実行しているコマンドが既読かどうかで判定されます。|
+|FindScenarioProperty|Scenario Property を取得します。|
 |RegisterScenarioProperty|Scenario Property にプロパティを追加します。|
+|RegisterScenarioPropertyFromArray|Scenario Property に文字列の配列を追加します。|
+|RegisterScenarioPropertyFromMap|Scenario Property に文字列の Map を追加します。|
 |RemoveScenarioProperty|Scenario Property からプロパティを削除します。|
 |ClearAllScenarioProperties|すべての Scenario Property を削除します。|
-|ClearScenarioProperty|特定のコマンドの Scenario Property をすべて削除します。|
+|ClearScenarioProperties|特定のコマンドの Scenario Property をすべて削除します。|
 
 ### 変数操作
 
@@ -150,16 +161,16 @@ Shiden Actor で使用することを想定したマクロです。
 
 |関数名|詳細|
 |-|-|
-|CaptureScreenToTexture2D|現在のウィジェットの状態をキャプチャします。|
 |SaveGame|サムネイルを指定して現在の進行状況を保存します。|
 |SaveGameWithScreenCapture|現在の進行状況を保存します。|
+|CaptureScreenToTexture2D|現在のウィジェットの状態をキャプチャします。|
 |StartFade|Fade を開始します。<br>複数プロセスからの同一レイヤーへの操作を禁止するために Owner のプロセス名を入れる必要があります。<br>プロセスの存在チェックは行われないため、コマンド以外から呼ぶ場合は適当な名前を指定してください。|
 |IsFadeCompleted|指定したレイヤーのフェード処理が完了したかどうかを返します。|
 |ClearAllFade|フェード処理によって生成された Shiden Fade Widget をすべて削除します。|
-|FindTextWidget|TextWidgetを取得します。|
-|ClearAllTexts|すべてのTextWidgetのテキストを空にします。|
 |FindImage|Imageを取得します。|
 |ClearAllImages|すべてのImageの画像を空にします。|
+|FindTextWidget|TextWidgetを取得します。|
+|ClearAllTexts|すべてのTextWidgetのテキストを空にします。|
 |StartImageFade|Image のフェード処理を開始します。<br>複数プロセスからの同一 Image への操作を禁止するために Owner のプロセス名を入れる必要があります。<br>プロセスの存在チェックは行われないため、コマンド以外から呼ぶ場合は適当な名前を指定してください。|
 |IsImageFadeCompleted|指定した Image のフェード処理が完了したかどうかを返します。|
 |SetOptions|選択肢をセットします。|
@@ -197,7 +208,7 @@ Shiden Actor で使用することを想定したマクロです。
 
 |関数名|詳細|
 |-|-|
-|GetAllFullText|すべての Text Type のテキストを取得します。|
+|GetAllFullTexts|すべての Text Type のテキストを取得します。|
 |GetFullText|指定された Text Type のテキストを取得します。<br>現在一部のテキストのみ表示している場合であっても全文を取得します。|
 |GetCurrentText|指定された Text Type の現在表示中のテキストを取得します。|
 |OpenWindow|TextWidget を開きます。|
@@ -205,4 +216,4 @@ Shiden Actor で使用することを想定したマクロです。
 |SetText|指定された Text Type にテキストをセットします。<br>Length には何文字目まで表示するかを指定します。|
 |ClearText|指定された Text Type にセットされたテキストをクリアします。|
 |ClearAllTexts|すべての Text Type のテキストをクリアします。|
-|PreviewTexts|指定された Text Type にテキストをセットします。<br>プレビューにおいて SetText のかわりに呼ばれます。|
+|PreviewText|指定された Text Type にテキストをセットします。<br>プレビューにおいて SetText のかわりに呼ばれます。|

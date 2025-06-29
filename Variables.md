@@ -60,7 +60,7 @@ PredefinedSystemVariable stores system variables that may be changed in-game.
 |BGMVolume|Sets the BGM volume.|
 |SEVolume|Sets the SE volume.|
 |VoiceVolume|Sets the voice volume.|
-|LanguageIndex|Specifies the language setting as a number.<br>0 corresponds to the default language, 1 to language 2, and so on.|
+|LanguageIndex|Specifies the language setting as a number.<br>0 corresponds to the default language, 1 to language 2, and so on.<br>Note that the language setting is intended for changes at the title, and changing it during gameplay may not work correctly.|
 |CharacterWaitTime|Specifies the text speed per character.|
 |AutoModeWaitTime|In auto mode, specifies how many seconds to wait after displaying text before moving to the next command.|
 |ShouldWaitForVoiceInAutoMode|Specifies whether to wait for voice playback to finish after displaying text in auto mode.|
