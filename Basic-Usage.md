@@ -22,11 +22,11 @@ The editor can be opened from Window > Shiden Editor.
 After opening the editor, create a scenario from File > New Scenario in the top left.<br>
 **Please create scenarios in the Shiden/Scenarios folder (this path can be changed in settings).**
 
-<img src="img/basic04.png" width="70%" />
+<img src="img/basic04.png" width="60%" />
 
 Once the scenario is created, press the Add to End button to add a new line.
 
-![image](img/basic05.png)
+<img src="img/basic05.png" width="90%" />
 
 As shown in the image below, enter any value in the Text parameter of the Command Detail tab.<br>
 If successful, your edits should be reflected in the Scenario Preview tab.
