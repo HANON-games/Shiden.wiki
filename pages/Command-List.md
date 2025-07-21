@@ -176,7 +176,7 @@ Must always be used together with an EndIf command.<br>
 
 Below is an example of branching implementation:
 
-![image](https://github.com/user-attachments/assets/ccc4a838-eb39-4b99-a7d5-fbc7bea9505e)
+<img src="https://github.com/HANON-games/Shiden/wiki/img/command01.png" width="65%" />
 
 |Parameter Name|Details|
 |-|-|
