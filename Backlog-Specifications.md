@@ -37,7 +37,9 @@ For details about Text Widget, see [04. Widget Editing](https://github.com/HANON
 ## Manipulating Backlog in Custom Commands
 
 You can add or update BacklogItems using the following nodes.  
-Note that simply adding a BacklogItem will not display it in the Backlog screen.  
-You need to write processing to select and display the content of BacklogItems by referring to the implementation of WBP_ShidenBacklogSample.
 
 <img src="img/backlog01.png" width="70%" />
+
+> [!IMPORTANT]
+> Simply adding a BacklogItem does not display it in the Backlog screen.
+> You need to write processing to select and display the content of BacklogItems by referring to the sample implementation of Backlog.

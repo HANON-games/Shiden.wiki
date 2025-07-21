@@ -6,13 +6,15 @@ It can be opened from Window > Shiden Asset List.
 
 <img src="img/assetlist01.png" width="90%" />
 
-Shiden Asset List includes the following items.  
-Note that assets specified in non-read-only variables may not appear in the Asset List.
+Shiden Asset List includes the following items.
 
 |Item Name|Details|
 |-|-|
 |Asset List|Shows information about assets currently referenced in scenarios.|
 |Search Unused Assets in Scenarios|Allows searching for assets not referenced in scenarios.|
+
+> [!WARNING]
+> Assets specified in non-read-only variables may not appear in the Asset List.
 
 ## Asset List
 

@@ -7,12 +7,14 @@ Window > Shiden Asset List から開くことが出来ます。
 <img src="img/assetlist01.png" width="90%" />
 
 Shiden Asset List には以下の項目があります。  
-なお、読み取り専用でない変数に指定されたアセットは Asset List に表示されない場合があります。
 
 |項目名|詳細|
 |-|-|
 |Asset List|現在シナリオで参照されているアセットの情報を見ることが出来ます。|
 |Search Unused Assets in Scenarios|シナリオで参照されていないアセットを検索できます。|
+
+> [!WARNING]
+> 読み取り専用でない変数に指定されたアセットは Asset List に表示されない場合があります。
 
 ## Asset List
 

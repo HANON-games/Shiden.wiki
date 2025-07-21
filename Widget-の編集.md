@@ -37,7 +37,8 @@ BaseLayer
    └ ConfigMenuLayer
 ```
 
-TextBaseLayerとMenuBaseLayerは特殊なレイヤーとなっており、TextBaseLayer内にあるものはテキストとして、MenuBaseLayer内にあるものはメニューとして扱われます。
+> [!NOTE]
+> TextBaseLayerとMenuBaseLayerは特殊なレイヤーとなっており、TextBaseLayer内にあるものはテキストとして、MenuBaseLayer内にあるものはメニューとして扱われます。
 
 ### コマンドから Widget の Item を指定する
 

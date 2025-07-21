@@ -29,7 +29,8 @@ Macro parameters have the following features:
 - You can set default values
 - You can set ReadOnly attributes
 
-When the ReadOnly attribute is enabled, asset loading is optimized, so it's recommended to enable the ReadOnly attribute if you won't be changing parameters during macro execution.
+> [!NOTE]
+> When the ReadOnly attribute is enabled, asset loading is optimized, so it's recommended to enable the ReadOnly attribute if you won't be changing parameters during macro execution.
 
 ## Macro Creation Example
 
@@ -38,21 +39,21 @@ As an example, let's consider a command that displays three elements: "character
 
 <img src="img/macro02.png" width="80%" />
 
-A macro that displays "character image," "character name," and "dialogue" when inputting speaker and dialogue can be expressed as follows:
+<br>A macro that displays "character image," "character name," and "dialogue" when inputting speaker and dialogue can be expressed as follows:
 
 ![](img/macro03.png)
 
-The macro parameters prepare two: "Speaker" representing the speaker and "Text" representing the dialogue. Both types are String, and since values won't be changed during macro processing, enable the ReadOnly attribute.
+<br>The macro parameters prepare two: "Speaker" representing the speaker and "Text" representing the dialogue. Both types are String, and since values won't be changed during macro processing, enable the ReadOnly attribute.
 Also, set Speaker as an Enum as shown in the figure below. This makes argument specification a dropdown, preventing input errors in speaker names.
 
 ![](img/macro04.png)
 
-Once you've created the macro, let's call the created macro.
+<br>Once you've created the macro, let's call the created macro.
 
 Create a new scenario and use the RunMacro command to call the macro you just created.
 For example, inputting as follows can express Shiden-chan's dialogue.
 
 <img src="img/macro05.png" width="90%" />
 
-The entire scenario looks like this:
+<br>The entire scenario looks like this:
 By using macros, you can make scenarios themselves more readable and easier to write.

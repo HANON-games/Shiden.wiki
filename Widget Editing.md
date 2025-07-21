@@ -37,7 +37,8 @@ BaseLayer
    └ ConfigMenuLayer
 ```
 
-TextBaseLayer and MenuBaseLayer are special layers. Items within TextBaseLayer are treated as text, while items within MenuBaseLayer are treated as menus.
+> [!NOTE]
+> TextBaseLayer and MenuBaseLayer are special layers. Items within TextBaseLayer are treated as text, while items within MenuBaseLayer are treated as menus.
 
 ### Specifying Widget Items from Commands
 

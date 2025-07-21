@@ -37,8 +37,10 @@ Text Widget の詳細は [04.Widgetの編集](https://github.com/HANON-games/Shi
 
 ## 自作コマンド等における Backlog の操作
 
-以下のノードを使用することで BacklogItem の追加や更新等を行うことが出来ます。  
-なお、BacklogItem を追加するだけでは Backlog 画面には表示されません。  
-WBP_ShidenBacklogSample の実装を参考に、BacklogItem の内容を取捨選択して表示する処理を書く必要があります。
+以下のノードを使用することで BacklogItem の追加や更新等を行うことが出来ます。
 
 <img src="img/backlog01.png" width="70%" />
+
+> [!IMPORTANT]
+> BacklogItem を追加するだけでは、Item に追加した内容が Backlog 画面に表示されることはありません。  
+> バックログのサンプル実装を参考に、BacklogItem の内容を取捨選択して表示する処理を書く必要があります。
