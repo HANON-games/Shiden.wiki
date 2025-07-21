@@ -32,7 +32,7 @@ For details about Text Widget, see [04. Widget Editing](https://github.com/HANON
 
 |Item Name|Details|
 |-|-|
-|InputText|Stores the text content input by the player.|
+|InputText|Stores the text contÏent input by the player.|
 
 ## Manipulating Backlog in Custom Commands
 
