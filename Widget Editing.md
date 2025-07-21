@@ -8,7 +8,7 @@ To use a custom Widget, follow these steps:
 
 Right-click in the Content Browser tab and select Shiden Widget to create one.
 
-![image](https://github.com/user-attachments/assets/1e24768f-ea4a-4757-bf2a-dae5295d77a5)
+![image](img/widget-edit01.png)
 
 ### Editing the Widget
 
@@ -16,7 +16,7 @@ Open the created Widget and edit its layout.<br>
 Layers are pre-divided according to their content.<br>
 Edit while referring to the sample content.
 
-![image](https://github.com/user-attachments/assets/0cde3263-bd76-4d88-bfc2-0e15ad89effd)
+![image](img/widget-edit02.png)
 
 ### Widget Layers
 
@@ -60,7 +60,7 @@ Note that the ChangeVisibility command works with all types of Widgets.
 
 The Widget used for scenario playback and preview can be changed from Widget Class in Project Settings.
 
-![image](https://github.com/user-attachments/assets/5b02aa45-183d-476a-af2c-a844b60f00e0)
+![image](img/widget-edit03.png)
 
 ## Text Widget
 Text Widget is a Widget used for displaying text within a Shiden Widget.<br>

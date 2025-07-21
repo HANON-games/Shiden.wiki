@@ -8,7 +8,7 @@
 
 Content Browser タブにて右クリックし、Shiden Widget を押下して作成します。
 
-![image](https://github.com/user-attachments/assets/1e24768f-ea4a-4757-bf2a-dae5295d77a5)
+![image](img/widget-edit01.png)
 
 ### Widget の編集
 
@@ -16,7 +16,7 @@ Content Browser タブにて右クリックし、Shiden Widget を押下して�
 予め内容に応じたレイヤーが分けられています。<br>
 サンプルの内容を参考にしながら編集します。
 
-![image](https://github.com/user-attachments/assets/0cde3263-bd76-4d88-bfc2-0e15ad89effd)
+![image](img/widget-edit02.png)
 
 ### Widget のレイヤー
 
@@ -60,7 +60,7 @@ Shiden Widgetの中に配置したWidgetは、Widget名を指定することで�
 
 シナリオ再生および Preview に使用する Widget は Project Settings の Widget Class から変更できます。
 
-![image](https://github.com/user-attachments/assets/5b02aa45-183d-476a-af2c-a844b60f00e0)
+![image](img/widget-edit03.png)
 
 ## Text Widget
 Text Widget は Shiden Widget の中でテキストを表示するための Widget です。<br>
