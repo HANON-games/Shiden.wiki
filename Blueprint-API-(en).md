@@ -2,8 +2,10 @@ This page explains the Blueprint API defined in Shiden.
 
 ## About Categories
 
-The Blueprint API provided by Shiden is included in the `Shiden Visual Novel` category.<br>
-There is also a `SvnInternal` category, but **this is for internal implementation and should not be used in principle.**
+The Blueprint API provided by Shiden is included in the `Shiden Visual Novel` category.
+
+> [!WARNING]
+> There is also a `SvnInternal` category, but **this is for internal implementation and should not be used in principle.**
 
 ## MacroLibrary
 

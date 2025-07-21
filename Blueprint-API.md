@@ -2,8 +2,10 @@
 
 ## カテゴリについて
 
-Shiden が提供している Blueprint API は `Shiden Visual Novel` カテゴリに含まれています。<br>
-このほかにも `SvnInternal` カテゴリがありますが、**こちらは内部実装向けのものであり、原則使用しないでください。**
+Shiden が提供している Blueprint API は `Shiden Visual Novel` カテゴリに含まれています。
+
+> [!WARNING]
+> このほかにも `SvnInternal` カテゴリがありますが、**こちらは内部実装向けのものであり、原則使用しないでください。**
 
 ## MacroLibrary
 
