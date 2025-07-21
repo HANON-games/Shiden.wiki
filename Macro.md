@@ -17,7 +17,7 @@ Using macros provides the following benefits and allows for efficient scenario c
 Macros can be created from File > New Macro in Shiden Editor.
 In the macro editing screen, you can input commands just like in scenarios.
 
-<img src="../img/macro01.png" width="80%" />
+<img src="img/macro01.png" width="80%" />
 
 ## About Macro Parameters
 
@@ -36,23 +36,23 @@ When the ReadOnly attribute is enabled, asset loading is optimized, so it's reco
 As an example, let's consider a command that displays three elements: "character image," "character name," and "dialogue" when inputting a speaker and dialogue.
 (Prepare by editing the Shiden Widget in advance and adding a Character panel to display character images in the center)
 
-<img src="../img/macro02.png" width="80%" />
+<img src="img/macro02.png" width="80%" />
 
 A macro that displays "character image," "character name," and "dialogue" when inputting speaker and dialogue can be expressed as follows:
 
-![](../img/macro03.png)
+![](img/macro03.png)
 
 The macro parameters prepare two: "Speaker" representing the speaker and "Text" representing the dialogue. Both types are String, and since values won't be changed during macro processing, enable the ReadOnly attribute.
 Also, set Speaker as an Enum as shown in the figure below. This makes argument specification a dropdown, preventing input errors in speaker names.
 
-![](../img/macro04.png)
+![](img/macro04.png)
 
 Once you've created the macro, let's call the created macro.
 
 Create a new scenario and use the RunMacro command to call the macro you just created.
 For example, inputting as follows can express Shiden-chan's dialogue.
 
-<img src="../img/macro05.png" width="90%" />
+<img src="img/macro05.png" width="90%" />
 
 The entire scenario looks like this:
 By using macros, you can make scenarios themselves more readable and easier to write.

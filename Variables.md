@@ -78,4 +78,4 @@ Default values for PredefinedSystemVariable can be specified in ProjectSettings.
 To reflect these default values in the editor, open Shiden Debugger and click `Reset Predefined System Variables of System Save`.<br>
 (Since values already saved in system save take precedence, you need to overwrite the system save with default values.)
 
-![image](../img/variables01.png)
+![image](img/variables01.png)
