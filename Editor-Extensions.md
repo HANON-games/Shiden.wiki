@@ -6,7 +6,7 @@ You can create custom Widgets for use in the Command Detail tab of the editor by
 
 Right-click in the Content Browser and select Editor Input.
 
-![image](https://github.com/user-attachments/assets/75b63706-d12f-4c68-9d7c-4a972145ceec)
+![image](img/editor-ext01.png)
 
 ## Editing the Widget
 
@@ -20,4 +20,4 @@ Open the Widget you just created and edit the following functions:
 
 To notify the Shiden Editor that a value has been input to the Widget, call the OnValueChanged function of EUW_ShidenInputBase.
 
-![image](https://github.com/user-attachments/assets/52208ab0-a6f8-41a6-98a4-462e8b0c9182)
+<img src="img/editor-ext02.png" width="80%" />

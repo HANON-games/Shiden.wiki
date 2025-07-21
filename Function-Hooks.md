@@ -13,4 +13,4 @@ The Interface includes the following functions:
 |OnPreProcessCommand|Called before ProcessCommand is called.<br>Note that for commands that wait for input, this will be called every Tick.|
 |OnPostProcessCommand|Called after ProcessCommand is called.|
 
-![image](https://github.com/user-attachments/assets/2921bffc-f258-4613-8bd5-3547ef62bf51)
+![image](img/hook01.png)

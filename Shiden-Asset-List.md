@@ -4,7 +4,7 @@
 Shiden Asset List はシナリオで使用されているアセットを可視化するツールです。
 Window > Shiden Asset List から開くことが出来ます。
 
-![image](https://github.com/user-attachments/assets/49d211ca-a157-42d6-b8da-e54702d7dce2)
+<img src="img/assetlist01.png" width="90%" />
 
 Shiden Asset List には以下の項目があります。  
 なお、読み取り専用でない変数に指定されたアセットは Asset List に表示されない場合があります。

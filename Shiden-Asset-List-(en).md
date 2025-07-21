@@ -4,7 +4,7 @@ This page explains the Shiden Asset List.
 Shiden Asset List is a tool that visualizes assets used in scenarios.
 It can be opened from Window > Shiden Asset List.
 
-![image](https://github.com/user-attachments/assets/49d211ca-a157-42d6-b8da-e54702d7dce2)
+<img src="img/assetlist01.png" width="90%" />
 
 Shiden Asset List includes the following items.  
 Note that assets specified in non-read-only variables may not appear in the Asset List.
