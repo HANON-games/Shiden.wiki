@@ -23,8 +23,9 @@ There are 7 variable data types:
 - Vector2
 - Vector3
 
-AssetPath type is an alias of String type.  
-Internally, it is treated as a String.
+> [!NOTE]
+> AssetPath type is an alias of String type.
+> Internally, it is treated as a String.
 
 ## AssetPath Types
 
@@ -76,6 +77,8 @@ PredefinedSystemVariable stores system variables that may be changed in-game.
 
 Default values for PredefinedSystemVariable can be specified in ProjectSettings.<br>
 To reflect these default values in the editor, open Shiden Debugger and click `Reset Predefined System Variables of System Save`.<br>
-(Since values already saved in system save take precedence, you need to overwrite the system save with default values.)
+
+> [!IMPORTANT]
+> The saved system save values take precedence over the settings. If you change the default values, don't forget to overwrite the system save with the default values.
 
 ![image](img/variables01.png)

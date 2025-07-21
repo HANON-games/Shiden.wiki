@@ -32,7 +32,7 @@ The editor can be opened from Window > Shiden Editor.
 
 <img src="img/basic05.png" width="90%" />
 
-As shown in the image below, enter any value in the Text parameter of the Command Detail tab.<br>
+<br>As shown in the image below, enter any value in the Text parameter of the Command Detail tab.<br>
 If successful, your edits should be reflected in the Scenario Preview tab.
 
 ![image](img/basic06.png)
