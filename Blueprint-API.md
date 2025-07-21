@@ -17,7 +17,7 @@ Shiden Actor で使用することを想定したマクロです。
 |PlayScenarioByPackageName|パッケージ名を指定してシナリオを再生します。<br>シナリオのステータスがBreak、Complete、Errorのいずれかになった場合に終了するので適切にハンドリングを行う必要があります。|
 |PlayScenarioFromSave|セーブスロットを指定してシナリオを再生します。<br>シナリオのステータスがBreak、Complete、Errorのいずれかになった場合に終了するので適切にハンドリングを行う必要があります。|
 
-![image](https://github.com/user-attachments/assets/e0a6f565-885e-47eb-a0fb-81b8c140d1aa)
+![image](img/blueprint01.png)
 
 ## BlueprintFunctionLibrary
 

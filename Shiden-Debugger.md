@@ -5,7 +5,7 @@
 Shiden Debugger はシナリオのデバッグに役立つデバッガです。<br>
 Window > Shiden Debugger から開くことが出来ます。
 
-![image](https://github.com/user-attachments/assets/a3576c1d-1b67-4c8b-8bfb-42d8f04016e4)
+<img src="img/debugger01.png" width="70%" />
 
 Shiden Debugger には以下の項目があります。
 

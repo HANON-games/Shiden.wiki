@@ -40,4 +40,4 @@ You can add or update BacklogItems using the following nodes.
 Note that simply adding a BacklogItem will not display it in the Backlog screen.  
 You need to write processing to select and display the content of BacklogItems by referring to the implementation of WBP_ShidenBacklogSample.
 
-![image](https://github.com/user-attachments/assets/445e575f-4cb7-4b35-a0ce-3e4c307c8781)
+<img src="img/backlog01.png" width="70%" />

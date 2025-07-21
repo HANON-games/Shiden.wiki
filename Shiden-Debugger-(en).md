@@ -5,7 +5,7 @@ This page explains the Shiden Debugger.
 Shiden Debugger is a debugger that helps with scenario debugging.<br>
 It can be opened from Window > Shiden Debugger.
 
-![image](https://github.com/user-attachments/assets/a3576c1d-1b67-4c8b-8bfb-42d8f04016e4)
+<img src="img/debugger01.png" width="70%" />
 
 Shiden Debugger includes the following items:
 

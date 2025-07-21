@@ -41,4 +41,4 @@ Text Widget の詳細は [04.Widgetの編集](https://github.com/HANON-games/Shi
 なお、BacklogItem を追加するだけでは Backlog 画面には表示されません。  
 WBP_ShidenBacklogSample の実装を参考に、BacklogItem の内容を取捨選択して表示する処理を書く必要があります。
 
-![image](https://github.com/user-attachments/assets/445e575f-4cb7-4b35-a0ce-3e4c307c8781)
+<img src="img/backlog01.png" width="70%" />

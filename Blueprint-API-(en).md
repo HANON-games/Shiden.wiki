@@ -17,7 +17,7 @@ These are macros intended for use with Shiden Actor.
 |PlayScenarioByPackageName|Plays a scenario specified by package name.<br>Requires proper handling as it ends when the scenario status becomes Break, Complete, or Error.|
 |PlayScenarioFromSave|Plays a scenario from a specified save slot.<br>Requires proper handling as it ends when the scenario status becomes Break, Complete, or Error.|
 
-![image](https://github.com/user-attachments/assets/e0a6f565-885e-47eb-a0fb-81b8c140d1aa)
+![image](img/blueprint01.png)
 
 ## BlueprintFunctionLibrary
 

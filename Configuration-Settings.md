@@ -24,7 +24,7 @@ The following items can be configured:
 |SystemVariableDefinitions|Allows defining SystemVariables.|
 |AutoSaveOnMobileAppWillDeactivate|Saves to the `Auto Save` slot just before the application becomes inactive.|
 
-![image](https://github.com/user-attachments/assets/44f6f72d-12fa-460d-9703-2013f15def7c)
+![image](img/config01.png)
 
 ## Editor Preferences
 
@@ -37,4 +37,4 @@ The following items can be configured:
 |AutoSaveScenario|Specifies whether to enable automatic saving of scenarios.|
 |DefaultCommand|Specifies the default command name set when adding new lines in the Shiden editor.|
 
-![image](https://github.com/user-attachments/assets/f41fa87c-ecce-488c-8414-1f2ca9e89a60)
+![image](img/config02.png)
