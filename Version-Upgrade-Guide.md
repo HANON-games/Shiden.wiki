@@ -1,0 +1,43 @@
+This page outlines the steps required to upgrade from previous versions.
+
+## Upgrade Steps
+
+### ~ Ver.1.1.1 => Ver.1.2.0+
+
+#### ShidenActor
+
+1. The section outlined in red below has been added. Copy the implementation from Plugins/Shiden Visual Novel Editor Content/Samples/AC_ShidenActorSample into your own ShidenActor as needed.
+
+<img src="img/version-up01.png" width="100%" />
+
+2. Compile and make sure no errors are reported.
+
+#### ShidenWidget (only if you have created one)
+
+1. The GetSaveSlotMetadata function should now show an error, so delete it once.
+
+<img src="img/version-up02.png" width="100%" />
+
+2. Open the Functions tab, click Override, and add GetSaveSlotMetadata again.
+
+<img src="img/version-up03.png" width="60%" />
+
+3. Copy the contents of GetSaveSlotMetadata from Plugins/Shiden Visual Novel Editor Content/Samples/WBP_ShidenWidgetSample and paste them into the GetSaveSlotMetadata function you recreated in step 2.
+
+<img src="img/version-up04.png" width="80%" />
+
+4. Several connections will be broken and show errors like in the image below. Reconnect the nodes correctly.
+
+<img src="img/version-up05.png" width="80%" />
+
+Once everything is wired correctly it should look like this:
+
+<img src="img/version-up06.png" width="80%" />
+
+5. Compile and make sure no errors are reported.
+
+6. The section outlined in red below has been added. Copy the implementation from Plugins/Shiden Visual Novel Editor Content/Samples/WBP_ShidenWidgetSample into your own ShidenWidget.
+
+<img src="img/version-up07.png" width="100%" />
+
+7. Compile again and confirm that no errors remain.

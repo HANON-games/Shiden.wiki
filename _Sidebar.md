@@ -13,6 +13,7 @@
   * [[12. 関数フック|関数フック]]
   * [[13. Blueprint API|Blueprint API]]
   * [[14. エディタの拡張|エディタの拡張]]
+  * [[15. バージョンアップガイド|バージョンアップガイド]]
   * [[99. クレジット|クレジット]]
 * [[English|Home-(en)]]
   * [[01. Basic Usage|Basic Usage]]
@@ -29,4 +30,5 @@
   * [[12. Function Hooks|Function Hooks]]
   * [[13. Blueprint API|Blueprint API (en)]]
   * [[14. Editor Extensions|Editor Extensions]]
+  * [[15. Version Upgrade Guide|Version Upgrade Guide]]
   * [[99. Credits|Credits]]
