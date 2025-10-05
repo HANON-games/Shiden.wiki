@@ -1,5 +1,8 @@
 This page outlines the steps required to upgrade from previous versions.
 
+- [Upgrade Steps](#upgrade-steps)
+    - [~ Ver.1.1.1 => Ver.1.2.0+](#-ver111--ver120)
+
 ## Upgrade Steps
 
 ### ~ Ver.1.1.1 => Ver.1.2.0+
