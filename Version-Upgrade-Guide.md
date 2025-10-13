@@ -1,9 +1,18 @@
 This page outlines the steps required to upgrade from previous versions.
 
 - [Upgrade Steps](#upgrade-steps)
+    - [~ Ver.1.1.1 => Ver.1.4.0+](#-ver111--ver140)
     - [~ Ver.1.1.1 => Ver.1.2.0+](#-ver111--ver120)
 
 ## Upgrade Steps
+
+### ~ Ver.1.1.1 => Ver.1.4.0+
+
+#### ShidenTextWidget (only if you have created one)
+
+1. As needed, add Decorators to the Appearance/DecoratorClasses of the RichTextBlock. By adding BP_ShidenRichTextBlockRubyDecorator, you can enable ruby text support.
+
+<img src="img/version-up08.png" width="100%" />
 
 ### ~ Ver.1.1.1 => Ver.1.2.0+
 
