@@ -1,10 +1,18 @@
 This page outlines the steps required to upgrade from previous versions.
 
 - [Upgrade Steps](#upgrade-steps)
+    - [~ Ver.1.1.1 => Ver.1.5.1+](#-ver111--ver151)
     - [~ Ver.1.1.1 => Ver.1.4.0+](#-ver111--ver140)
     - [~ Ver.1.1.1 => Ver.1.2.0+](#-ver111--ver120)
 
 ## Upgrade Steps
+
+### ~ Ver.1.1.1 => Ver.1.5.1+
+
+In versions 1.5.1 and later, the following assets have been removed.  
+Please replace them as needed.
+- Content/Samples/FFE_ShidenForceFeedbackSample.uasset
+- Content/Misc/ClearTexture.uasset
 
 ### ~ Ver.1.1.1 => Ver.1.4.0+
 
