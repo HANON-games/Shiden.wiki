@@ -16,7 +16,7 @@ Please replace them as needed.
 
 ### ~ Ver.1.1.1 => Ver.1.4.0+
 
-#### ShidenTextWidget (only if you have created one)
+#### ShidenTextWidget and ShidenSaveSlot (only if you have created one)
 
 1. As needed, add Decorators to the Appearance/DecoratorClasses of the RichTextBlock. By adding BP_ShidenRichTextBlockRubyDecorator, you can enable ruby text support.
 
