@@ -148,6 +148,17 @@ This command assigns a value to a variable.
 |VariableName|Specifies the name of the variable to assign the value to.|
 |Value|Specifies the value to assign.|
 
+## AssignExpression Command
+
+This command evaluates an expression and assigns the result to a variable.<br>
+For details, see [[Expression (en)]] page.
+
+|Parameter Name|Details|
+|-|-|
+|VariableKind|Specifies the type of variable to assign the value to.|
+|VariableName|Specifies the name of the variable to assign the value to.|
+|Expression|Specifies the expression to evaluate. Variables can be referenced using `{VariableName}` format.|
+
 ## Calculation Command
 
 This command performs calculations using variable values.<br>
@@ -185,10 +196,21 @@ Below is an example of branching implementation:
 |Operator|Specifies the condition operator.|
 |RightHandValue|Specifies the right-hand value of the condition.|
 
+## IfExpression Command
+
+This command evaluates an expression and performs branching.<br>
+Commands after the IfExpression command are only executed if the condition is met.<br>
+Must always be used together with an EndIf command.<br>
+For details, see [[Expression (en)]] page.
+
+|Parameter Name|Details|
+|-|-|
+|Expression|Specifies the expression to evaluate.|
+
 ## ElseIf Command
 
 This command performs branching.<br>
-This command is executed if the If command's condition was false.
+This command is executed if the If or IfExpression command's condition was false.
 
 |Parameter Name|Details|
 |-|-|
@@ -196,6 +218,16 @@ This command is executed if the If command's condition was false.
 |VariableName|Specifies the name of variable used for the condition.|
 |Operator|Specifies the condition operator.|
 |RightHandValue|Specifies the right-hand value of the condition.|
+
+## ElseIfExpression Command
+
+This command evaluates an expression and performs branching.<br>
+This command is evaluated when the If or IfExpression command's condition was false.<br>
+For details, see [[Expression (en)]] page.
+
+|Parameter Name|Details|
+|-|-|
+|Expression|Specifies the expression to evaluate.|
 
 ## Else Command
 
@@ -216,6 +248,16 @@ This command infinitely loops between LoopWhile and EndLoopWhile while the condi
 |VariableName|Specifies the name of variable used for the condition.|
 |Operator|Specifies the condition operator.|
 |RightHandValue|Specifies the right-hand value of the condition.|
+
+## LoopWhileExpression Command
+
+This command evaluates an expression and performs looping.<br>
+Loops between LoopWhileExpression and EndLoopWhile while the condition is met.<br>
+For details, see [[Expression (en)]] page.
+
+|Parameter Name|Details|
+|-|-|
+|Expression|Specifies the expression to evaluate.|
 
 ## EndLoopWhile Command
 
