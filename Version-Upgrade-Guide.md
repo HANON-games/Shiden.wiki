@@ -1,20 +1,33 @@
 This page outlines the steps required to upgrade from previous versions.
 
 - [Upgrade Steps](#upgrade-steps)
-    - [~ Ver.1.1.1 => Ver.1.5.1+](#-ver111--ver151)
-    - [~ Ver.1.1.1 => Ver.1.4.0+](#-ver111--ver140)
-    - [~ Ver.1.1.1 => Ver.1.2.0+](#-ver111--ver120)
+    - [Ver.1.7.0+](#ver170)
+    - [Ver.1.5.1+](#ver151)
+    - [Ver.1.4.0+](#ver140)
+    - [Ver.1.2.0+](#ver120)
 
 ## Upgrade Steps
 
-### ~ Ver.1.1.1 => Ver.1.5.1+
+### Ver.1.7.0+
+
+The order of the arguments for the Options command has been changed.  
+Normally, this change does not affect behavior, but for the CSV import/export feature,  
+the Options command is not compatible with previous versions.  
+Therefore, if you have exported scenarios to CSV that use the Options command,  
+please follow the steps below:  
+
+1. Import the CSV file into the editor
+2. Update Shiden
+3. After the update, export the CSV again if necessary
+
+### Ver.1.5.1+
 
 In versions 1.5.1 and later, the following assets have been removed.  
 Please replace them as needed.
 - Content/Samples/FFE_ShidenForceFeedbackSample.uasset
 - Content/Misc/ClearTexture.uasset
 
-### ~ Ver.1.1.1 => Ver.1.4.0+
+### Ver.1.4.0+
 
 #### ShidenTextWidget and ShidenSaveSlot (only if you have created one)
 
@@ -22,7 +35,7 @@ Please replace them as needed.
 
 <img src="img/version-up08.png" width="100%" />
 
-### ~ Ver.1.1.1 => Ver.1.2.0+
+### Ver.1.2.0+
 
 #### ShidenActor
 
