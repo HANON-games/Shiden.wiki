@@ -1,12 +1,25 @@
 This page outlines the steps required to upgrade from previous versions.
 
 - [Upgrade Steps](#upgrade-steps)
+    - [Ver.1.8.0+](#ver180)
     - [Ver.1.7.0+](#ver170)
     - [Ver.1.5.1+](#ver151)
     - [Ver.1.4.0+](#ver140)
     - [Ver.1.2.0+](#ver120)
 
 ## Upgrade Steps
+
+### Ver.1.8.0+
+
+#### Impact of Refactoring C++ Includes
+
+If you are extending functionality in C++, compilation errors may occur.  
+If errors do occur, please review and correct your includes accordingly.
+
+#### ShidenActor
+
+The load process for the save data in ShidenActorSample has been revised.  
+Existing ShidenActor implementations can still be used without modification, but please update them if necessary.
 
 ### Ver.1.7.0+
 
