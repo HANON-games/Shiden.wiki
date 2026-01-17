@@ -1,6 +1,7 @@
 This page outlines the steps required to upgrade from previous versions.
 
 - [Upgrade Steps](#upgrade-steps)
+    - [Ver.1.10.0+](#ver1100)
     - [Ver.1.8.0+](#ver180)
     - [Ver.1.7.0+](#ver170)
     - [Ver.1.5.1+](#ver151)
@@ -8,6 +9,29 @@ This page outlines the steps required to upgrade from previous versions.
     - [Ver.1.2.0+](#ver120)
 
 ## Upgrade Steps
+
+### Ver.1.10.0+
+
+#### Impact of Global Fade Specification Changes
+
+If you are using Global Fade in Blueprint, you may encounter compile errors.  
+If an error occurs, please correct it and recompile.
+
+#### Impact of ShidenManagerInterface Specification Changes
+
+If you are using functions defined in ShidenManagerInterface in Blueprint, you may encounter compile errors.  
+If an error occurs, please correct it and recompile.
+
+#### Impact of Editor Extension (ShidenInput) Specification Changes
+
+The specifications of ShidenInput have changed significantly. We apologize for the inconvenience, but we recommend rebuilding it.  
+Additionally, if you are using the VariableNameInputTemplate template, please modify it as needed, as the template parameter  VariableKindSourceIndex has been changed to VariableKindSourceArgName.  
+Please note that ShidenInput is expected to undergo further specification changes in the future.
+
+#### Impact of CommandDefinition Specification Changes
+
+If you have defined custom commands, modifications may be necessary.  
+We apologize for the inconvenience, but please review your command definitions.
 
 ### Ver.1.8.0+
 
