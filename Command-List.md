@@ -386,15 +386,15 @@ This command changes the position of a CanvasPanelSlot.
 |Parameter Name|Details|
 |-|-|
 |SlotName|Specifies the slot name.|
-|EasingFunction|Specifies how the movement works.|
+|EasingFunction|Specifies the easing function.|
 |Duration|Specifies the movement duration in seconds.|
 |ChangeType|Specifies whether to use absolute coordinates or relative coordinates from current position.|
-|OverridePosition|Specifies whether to override the position.|
-|OverrideSize|Specifies whether to override the size.|
-|OverrideZOrder|Specifies whether to override the ZOrder.|
+|OverwritePosition|Specifies the position to override.|
+|OverwriteSize|Specifies the size to override.|
+|OverwriteZOrder|Specifies the ZOrder to override.|
 |Steps|Specifies the number of steps, used by the Step fade function.|
 |BlendExp|Specifies the exponent used by certain blend functions to control the shape of the curve.|
-|WaitForCompletion|Waits for animation completion before proceeding to the next command.|
+|WaitForCompletion|Specifies whether to wait for animation completion before proceeding to the next command.|
 
 ## AutoSave Command
 
@@ -403,7 +403,7 @@ This command performs auto-save.
 |Parameter Name|Details|
 |-|-|
 |SlotName|Specifies the save slot.|
-|OverrideThumbnail|If specified, uses the specified image as thumbnail. If not specified, uses a screenshot as thumbnail.|
+|OverrideThumbnail|Specifies image as thumbnail.<br>If not specified, uses a screenshot as thumbnail.|
 
 ## Random Command
 
@@ -411,18 +411,18 @@ This command assigns a random number to a variable.
 
 |Parameter Name|Details|
 |-|-|
-|VariableKind|Specifies the type of variable to assign the value to.|
-|DestinationVariableName|Specifies the name of variable to assign the value to.|
+|VariableKind|Specifies the variable type to assign the value to.|
+|DestinationVariableName|Specifies the variable name to assign the value to.|
 |Min|Specifies the minimum value for the random number.|
 |Max|Specifies the maximum value for the random number.|
 
-## WaitClick Command
+## WaitForClick Command
 
 This command waits for input.
 
 |Parameter Name|Details|
 |-|-|
-|Skippable|Specifies whether this command can be skipped with the skip button.|
+|CanSkip|Specifies whether this command can be skipped with the skip button.|
 
 ## WaitUntil Command
 
@@ -430,8 +430,8 @@ This command waits until a specified condition is met.
 
 |Parameter Name|Details|
 |-|-|
-|VariableKind|Specifies the type of variable used for the condition.|
-|VariableName|Specifies the name of variable used for the condition.|
+|VariableKind|Specifies the variable type used for the condition.|
+|VariableName|Specifies the variable name used for the condition.|
 |Operator|Specifies the condition operator.|
 |RightHandValue|Specifies the right-hand value of the condition.|
 
@@ -473,7 +473,7 @@ This command manipulates the Scalar parameter of Image or Retainer Box material.
 |EndValue|Specifies the target value after change.|
 |Steps|Specifies the number of steps, used by the Step fade function.|
 |BlendExp|Specifies the exponent used by certain blend functions to control the shape of the curve.|
-|WaitForCompletion|Waits for animation completion before proceeding to the next command.|
+|WaitForCompletion|Specifies whether to wait for animation completion before proceeding to the next command.|
 
 ## ChangeMaterialTextureParameter Command
 
@@ -495,7 +495,7 @@ If the specified macro has arguments, they can also be set.
 |-|-|
 |MacroName|Specifies the macro name to execute.|
 
-## RunMacroAsParallel Command
+## RunMacroInParallel Command
 
 This command executes a macro in parallel (strictly speaking, concurrently).
 If the specified macro has arguments, they can also be set.
@@ -515,7 +515,7 @@ It's recommended to set wait for completion to true as it may cause issues other
 |ProcessName|Specifies the process name to stop.|
 |Reason|Specifies the reason for stopping.|
 |StopTiming|Specifies when to stop.|
-|WaitForCompletion|Waits for target process completion before proceeding to the next command.|
+|WaitForCompletion|Specifies whether to wait for target process completion before proceeding to the next command.|
 
 ## Print Command
 
