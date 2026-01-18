@@ -77,7 +77,7 @@ Start Time value doesn't seem to be reflected for MetaSound Source.
 
 |Parameter Name|Details|
 |-|-|
-|SoundType|Select the type of sound.|
+|SoundType|Specifies the sound type.|
 |TrackId|Specifies the track ID for playback.<br>If a sound is already playing on that track ID, it will be stopped.<br>This item is invalid for SE.|
 |SoundSource|Specifies the sound source to play.<br>If empty, stops the currently playing sound on that track ID.|
 |Volume|Specifies the playback volume.|
@@ -111,7 +111,7 @@ This command displays option.
 |Parameter Name|Details|
 |-|-|
 |DestinationVariableKind|Specifies the type of variable to store the selection result.|
-|DestinationVariableName|Specifies the name of the variable to store the selection result.<br>After a choice is made, this variable will be assigned a value from 0-4 based on the selected choice.|
+|DestinationVariableName|Specifies the variable name to store the selection result.<br>After a choice is made, this variable will be assigned a value from 0-4 based on the selected choice.|
 |HideTextLayer|Specifies whether to hide the text layer while displaying options.|
 |Option 1|Specifies the display content for option 1.|
 |Option 2|Specifies the display content for option 2.|
@@ -130,8 +130,8 @@ For the regular expression of allowed characters, you can specify patterns like:
 
 |Parameter Name|Details|
 |-|-|
-|MaxLength|Specifies the maximum number of characters that can be input. Unlimited if not specified.|
-|MaxLineCount|Specifies the maximum number of lines that can be input. Unlimited if not specified.|
+|MaxLength|Specifies the maximum number of characters that can be entered. Unlimited if not specified.|
+|MaxLineCount|Specifies the maximum number of lines that can be entered. Unlimited if not specified.|
 |AllowedCharacterRegex|Specifies allowed characters using regular expression.|
 |DefaultText|Specifies the content that is pre-filled in the input field.|
 |HintText|Specifies the content shown when the input field is empty.|
@@ -279,7 +279,7 @@ This command performs a jump to a specified tag.
 
 |Parameter Name|Details|
 |-|-|
-|TagName|Specifies the target tag name to jump to.|
+|TagName|Specifies the tag name to jump to.|
 
 ## EndScenario Command
 
@@ -315,9 +315,9 @@ This command plays animations defined in Shiden Widget.
 |Parameter Name|Details|
 |-|-|
 |AnimationName|Specifies the animation name.|
-|StartTime|Specifies the starting position of the animation.|
+|StartTime|Specifies the start position of the animation.|
 |NumLoops|Specifies the number of times to loop the animation.|
-|PlayMode|Specifies the play mode.|
+|PlayMode|Specifies the playback mode.|
 |PlayRate|Specifies the playback speed.|
 |RestoreState|Specifies whether to restore the state.|
 |WaitForCompletion|Specifies whether to wait for animation completion before proceeding to the next command.|
@@ -359,15 +359,15 @@ Greater than 150: In front of menus
 
 |Parameter Name|Details|
 |-|-|
-|LayerName|Specifies the layer name to fade.|
-|FadeType|Specifies whether to fade in or fade out.|
+|LayerName|Specifies the layer name for the fade.|
+|FadeType|Specifies fade in or fade out.|
 |FadeDuration|Specifies the fade duration in seconds.|
 |FadeFunction|Specifies how the fade works.|
 |TargetColor|Specifies the target color for the fade.|
 |Steps|Specifies the number of steps, used by the Step fade function.|
 |BlendExp|Specifies the exponent used by certain blend functions to control the shape of the curve.|
 |WaitForCompletion|Specifies whether to wait for fade completion before proceeding to the next command.|
-|ZOrder|Specifies the fade's ZOrder.|
+|ZOrder|Specifies the ZOrder for the fade.|
 |UseGlobalFade|Specifies whether to use global fade.<br>Global fade can be applied across scenarios.|
 
 ## ChangeVisibility Command
@@ -430,10 +430,10 @@ This command waits until a specified condition is met.
 
 |Parameter Name|Details|
 |-|-|
-|VariableKind|Specifies the variable type used for the condition.|
-|VariableName|Specifies the variable name used for the condition.|
+|VariableKind|Specifies the variable type to use for the condition.|
+|VariableName|Specifies the variable name to use for the condition.|
 |Operator|Specifies the condition operator.|
-|RightHandValue|Specifies the right-hand value of the condition.|
+|RightHandValue|Specifies the right-hand value for the condition.|
 
 ## ForceFeedback Command
 
