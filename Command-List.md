@@ -110,7 +110,7 @@ This command displays option.
 
 |Parameter Name|Details|
 |-|-|
-|DestinationVariableKind|Specifies the type of variable to store the selection result.|
+|DestinationVariableKind|Specifies the variable kind to store the selection result.|
 |DestinationVariableName|Specifies the variable name to store the selection result.<br>After a choice is made, this variable will be assigned a value from 0-4 based on the selected choice.|
 |HideTextLayer|Specifies whether to hide the text layer while displaying options.|
 |Option 1|Specifies the display content for option 1.|
