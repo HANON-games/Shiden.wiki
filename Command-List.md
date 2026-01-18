@@ -20,22 +20,22 @@ You can also use special characters like `&lt;` and `&gt;`.
 |TextWidgetName|Specifies the text widget name where text will be displayed.|
 |TextType|Specifies the text type. The display frame changes based on this type.|
 |Text|Specifies the text to display.|
-|WaitForInput|Waits for input after displaying the text.|
-|InstantTextDisplay|Displays the text immediately.|
+|WaitForInput|Specifies whether to wait for user interaction after text display.|
+|InstantTextDisplay|Specifies whether to display text immediately.|
 |Voice|Specifies the voice to play alongside the text.|
 |VoiceTrackId|Specifies the voice track ID.|
-|TextBlip|Specifies the blip sound.|
-|DisableAutoStopPreviousVoices|Even if the setting to stop previous voice during dialogue advancement or voice playback is enabled,<br>this prevents stopping the previous voice playback.<br>Used when you want to overlap voices.|
-|ContinueFromThePreviousText|If enabled, appends the text to existing content in the specified slot.|
-|Language 2|Text to display in the second language|
-|Language 3|Text to display in the third language|
-|Language 4|Text to display in the fourth language|
-|Language 5|Text to display in the fifth language|
-|Language 6|Text to display in the sixth language|
-|Language 7|Text to display in the seventh language|
-|Language 8|Text to display in the eighth language|
-|Language 9|Text to display in the ninth language|
-|Language 10|Text to display in the tenth language|
+|TextBlip|Specifies the text blip sound.|
+|DisableAutoStopPreviousVoices|Specifies whether to prevent stopping the previous voice playback, even when the setting to stop previous voices<br>during dialogue advancement or voice playback is enabled.<br>Use this when you want voices to overlap.|
+|ContinueFromThePreviousText|Specifies whether to append to the previous text.|
+|Language 2|Specifies the display text for the second language.|
+|Language 3||Specifies the display text for the third language.|
+|Language 4|Specifies the display text for the fourth language.|
+|Language 5|Specifies the display text for the fifth language.|
+|Language 6|Specifies the display text for the sixth language.|
+|Language 7|Specifies the display text for the seventh language.|
+|Language 8|Specifies the display text for the eighth language.|
+|Language 9|Specifies the display text for the ninth language.|
+|Language 10|Specifies the display text for the tenth language.|
 
 ## Image Command
 
@@ -49,14 +49,14 @@ For SlateBrush created from materials, since fade doesn't work, please adjust tr
 |-|-|
 |SlotName|Specifies the slot where the image will be displayed.|
 |Image|Specifies the image to display. If not specified, the image will fade out.|
-|OverwritePosition|Overrides the position when displaying the image.|
-|OverwriteSize|Overrides the size when displaying the image.|
-|OverwriteSizeToContent|Overrides the SizeToContent setting when displaying the image.|
+|OverwritePosition|Specifies the position to override when displaying the image.|
+|OverwriteSize|Specifies the size to override when displaying the image.|
+|OverwriteSizeToContent|Specifies the SizeToContent setting to override when displaying the image.|
 |FadeFunction|Specifies how the fade works.|
 |FadeDuration|Specifies the fade duration in seconds.|
-|Steps|Only valid when the fade type is Step.|
-|BlendExp|Only valid when the fade type is Ease.|
-|WaitForCompletion|Waits for animation completion before proceeding to the next command.|
+|Steps|Specifies the number of steps, used by the Step fade function.|
+|BlendExp|Specifies the exponent used by certain blend functions to control the shape of the curve.|
+|WaitForCompletion|Specifies whether to wait for animation completion before proceeding to the next command.|
 
 ## Sound Command
 
@@ -83,12 +83,13 @@ Start Time value doesn't seem to be reflected for MetaSound Source.
 |Volume|Specifies the playback volume.|
 |Pitch|Specifies the sound pitch.|
 |StartTime|Specifies the starting position of the sound.|
-|FadeType|Select fade in or fade out.|
+|FadeType|Specifies whether to fade in or fade out the sound.|
 |FadeFunction|Specifies how the fade works.|
 |FadeDuration|Specifies the fade duration in seconds.|
-|DisableAutoStopPreviousVoices|Only valid for Voice. Even if the setting to stop previous voice during dialogue advancement or voice playback is enabled,<br>this prevents stopping the previous voice playback.<br>Used when you want to overlap voices.|
-|WaitForFadeCompletion|Waits for fade completion.|
-|WaitForSoundCompletion|Waits for sound completion. Note: This will cause an error if the specified SoundCue is set to loop.|
+|DisableAutoStopPreviousVoices|Only valid for Voice.<br>Specifies whether to prevent stopping the previous voice playback, even when the setting to stop previous voices<br>during dialogue advancement or voice playback is enabled.<br>Use this when you want voices to overlap.|
+|WaitForFadeCompletion|Specifies whether to wait for fade completion.|
+|WaitForSoundCompletion|Specifies whether to wait for sound completion.<br>Note: This will cause an error if the specified SoundCue is set to loop.|
+|UseGlobalBGM|Specifies whether to use global BGM.<br>Global BGM can be played across scenarios.|
 
 ## AdjustBGMVolume Command
 
@@ -101,7 +102,7 @@ If the volume is set to 0, it stops the BGM.
 |Volume|Specifies the playback volume.|
 |FadeFunction|Specifies how the fade works.|
 |FadeDuration|Specifies the fade duration in seconds.|
-|WaitForCompletion|Waits for volume adjustment completion.|
+|WaitForCompletion|Specifies whether to wait for volume adjustment completion.|
 
 ## Options Command
 
@@ -109,14 +110,14 @@ This command displays option.
 
 |Parameter Name|Details|
 |-|-|
+|DestinationVariableKind|Specifies the type of variable to store the selection result.|
+|DestinationVariableName|Specifies the name of the variable to store the selection result.<br>After a choice is made, this variable will be assigned a value from 0-4 based on the selected choice.|
+|HideTextLayer|Hides the text layer while choices are displayed.|
 |Option 1|Content to display for option 1.|
 |Option 2|Content to display for option 2.|
 |Option 3|Content to display for option 3.|
 |Option 4|Content to display for option 4.|
 |Option 5|Content to display for option 5.|
-|DestinationVariableKind|Specifies the type of variable to store the selection result.|
-|DestinationVariableName|Specifies the name of the variable to store the selection result.<br>After a choice is made, this variable will be assigned a value from 0-4 based on the selected choice.|
-|HideTextLayer|Hides the text layer while choices are displayed.|
 |Language 2 Option 1 ~ Language 10 Option 5 |Content to display for option 1 in the 2nd ~ 10th language.<br>Language 2 Option 1 corresponds to the second language of Option 1, Language 2 Option 2 corresponds to the second language of Option 2, and so on.|
 
 ## TextInput Command
