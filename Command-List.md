@@ -112,13 +112,13 @@ This command displays option.
 |-|-|
 |DestinationVariableKind|Specifies the type of variable to store the selection result.|
 |DestinationVariableName|Specifies the name of the variable to store the selection result.<br>After a choice is made, this variable will be assigned a value from 0-4 based on the selected choice.|
-|HideTextLayer|Hides the text layer while choices are displayed.|
-|Option 1|Content to display for option 1.|
-|Option 2|Content to display for option 2.|
-|Option 3|Content to display for option 3.|
-|Option 4|Content to display for option 4.|
-|Option 5|Content to display for option 5.|
-|Language 2 Option 1 ~ Language 10 Option 5 |Content to display for option 1 in the 2nd ~ 10th language.<br>Language 2 Option 1 corresponds to the second language of Option 1, Language 2 Option 2 corresponds to the second language of Option 2, and so on.|
+|HideTextLayer|Specifies whether to hide the text layer while displaying options.|
+|Option 1|Specifies the display content for option 1.|
+|Option 2|Specifies the display content for option 2.|
+|Option 3|Specifies the display content for option 3.|
+|Option 4|Specifies the display content for option 4.|
+|Option 5|Specifies the display content for option 5.|
+|Language 2 Option 1 ~ Language 10 Option 5 |Specifies the display content for option 1 in the 2nd ~ 10th language.<br>Language 2 Option 1 corresponds to the second language of Option 1, Language 2 Option 2 corresponds to the second language of Option 2, and so on.|
 
 ## TextInput Command
 
@@ -133,11 +133,11 @@ For the regular expression of allowed characters, you can specify patterns like:
 |MaxLength|Specifies the maximum number of characters that can be input. Unlimited if not specified.|
 |MaxLineCount|Specifies the maximum number of lines that can be input. Unlimited if not specified.|
 |AllowedCharacterRegex|Specifies allowed characters using regular expression.|
-|DefaultText|Content that is pre-filled in the input field.|
-|HintText|Content shown when the input field is empty.|
-|DestinationVariableKind|Specifies the type of variable to store the input result.|
-|DestinationVariableName|Specifies the name of the variable to store the input result.|
-|HideTextLayer|Hides the text layer while the input field is displayed.|
+|DefaultText|Specifies the content that is pre-filled in the input field.|
+|HintText|Specifies the content shown when the input field is empty.|
+|DestinationVariableKind|Specifies the variable type to store the input result.|
+|DestinationVariableName|Specifies the variable name to store the input result.|
+|HideTextLayer|Specifies whether to hide the text layer while displaying the input field.|
 
 ## AssignVariable Command
 
@@ -145,8 +145,8 @@ This command assigns a value to a variable.
 
 |Parameter Name|Details|
 |-|-|
-|VariableKind|Specifies the type of variable to assign the value to.|
-|VariableName|Specifies the name of the variable to assign the value to.|
+|VariableKind|Specifies the variable type to assign the value to.|
+|VariableName|Specifies the variable name to assign the value to.|
 |Value|Specifies the value to assign.|
 
 ## AssignExpression Command
@@ -156,9 +156,9 @@ For details, see [[Expression (en)]] page.
 
 |Parameter Name|Details|
 |-|-|
-|VariableKind|Specifies the type of variable to assign the value to.|
-|VariableName|Specifies the name of the variable to assign the value to.|
-|Expression|Specifies the expression to evaluate. Variables can be referenced using `{VariableName}` format.|
+|VariableKind|Specifies the variable type to assign the value to.|
+|VariableName|Specifies the variable name to assign the value to.|
+|Expression|Specifies the expression to evaluate.<br>Variables can be referenced using `{VariableName}` format.|
 
 ## Calculation Command
 
@@ -175,8 +175,8 @@ This will increase the number value by 1.
 
 |Parameter Name|Details|
 |-|-|
-|VariableKind|Specifies the type of variable to modify.|
-|VariableName|Specifies the name of the variable to modify.<br>The calculation result will be stored in this variable.|
+|VariableKind|Specifies the variable type to modify.|
+|VariableName|Specifies the variable name to modify.<br>The calculation result will be stored in this variable.|
 |Operator|Specifies the calculation operator.|
 |Value|Specifies the value to use in the calculation.|
 
@@ -189,6 +189,18 @@ Must always be used together with an EndIf command.<br>
 Below is an example of branching implementation:
 
 <img src="img/command01.png" width="65%" />
+
+|Parameter Name|Details|
+|-|-|
+|VariableKind|Specifies the variable type used for the condition.|
+|VariableName|Specifies the variable name used for the condition.|
+|Operator|Specifies the condition operator.|
+|RightHandValue|Specifies the right-hand value of the condition.|
+
+## ElseIf Command
+
+This command performs branching.<br>
+This command is executed if the If or IfExpression command's condition was false.
 
 |Parameter Name|Details|
 |-|-|
@@ -207,18 +219,6 @@ For details, see [[Expression (en)]] page.
 |Parameter Name|Details|
 |-|-|
 |Expression|Specifies the expression to evaluate.|
-
-## ElseIf Command
-
-This command performs branching.<br>
-This command is executed if the If or IfExpression command's condition was false.
-
-|Parameter Name|Details|
-|-|-|
-|VariableKind|Specifies the type of variable used for the condition.|
-|VariableName|Specifies the name of variable used for the condition.|
-|Operator|Specifies the condition operator.|
-|RightHandValue|Specifies the right-hand value of the condition.|
 
 ## ElseIfExpression Command
 
@@ -245,8 +245,8 @@ This command infinitely loops between LoopWhile and EndLoopWhile while the condi
 
 |Parameter Name|Details|
 |-|-|
-|VariableKind|Specifies the type of variable used for the condition.|
-|VariableName|Specifies the name of variable used for the condition.|
+|VariableKind|Specifies the variable type used for the condition.|
+|VariableName|Specifies the variable name used for the condition.|
 |Operator|Specifies the condition operator.|
 |RightHandValue|Specifies the right-hand value of the condition.|
 
@@ -297,7 +297,7 @@ When using ShidenActorSample, entering ReturnToTitle as the break reason will re
 
 |Parameter Name|Details|
 |-|-|
-|Reason|Enter the reason for interruption.|
+|Reason|Specifies the reason for interruption.|
 
 ## Comment Command
 
@@ -306,7 +306,7 @@ It does not affect actual processing.
 
 |Parameter Name|Details|
 |-|-|
-|Comment|Enter your comment.|
+|Comment|Specifies the comment text.|
 
 ## WidgetAnimation Command
 
@@ -320,7 +320,7 @@ This command plays animations defined in Shiden Widget.
 |PlayMode|Specifies the play mode.|
 |PlayRate|Specifies the playback speed.|
 |RestoreState|Specifies whether to restore the state.|
-|WaitForCompletion|Waits for animation completion before proceeding to the next command.|
+|WaitForCompletion|Specifies whether to wait for animation completion before proceeding to the next command.|
 
 ## Delay Command
 
@@ -336,7 +336,7 @@ This command calls functions defined in Shiden Widget.
 
 |Parameter Name|Details|
 |-|-|
-|FunctionName|Specifies the function name.|
+|FunctionName|Specifies the function name to call.|
 |Argument 1|Specifies argument 1.|
 |Argument 2|Specifies argument 2.|
 |Argument 3|Specifies argument 3.|
@@ -360,14 +360,15 @@ Greater than 150: In front of menus
 |Parameter Name|Details|
 |-|-|
 |LayerName|Specifies the layer name to fade.|
-|FadeType|Select fade in or fade out.|
+|FadeType|Specifies whether to fade in or fade out.|
 |FadeDuration|Specifies the fade duration in seconds.|
 |FadeFunction|Specifies how the fade works.|
 |TargetColor|Specifies the target color for the fade.|
-|Steps|Only valid when the fade type is Step.|
-|BlendExp|Only valid when the fade type is Ease.|
-|WaitForCompletion|Waits for fade completion before proceeding to the next command.|
+|Steps|Specifies the number of steps, used by the Step fade function.|
+|BlendExp|Specifies the exponent used by certain blend functions to control the shape of the curve.|
+|WaitForCompletion|Specifies whether to wait for fade completion before proceeding to the next command.|
 |ZOrder|Specifies the fade's ZOrder.|
+|UseGlobalFade|Specifies whether to use global fade.<br>Global fade can be applied across scenarios.|
 
 ## ChangeVisibility Command
 
@@ -375,7 +376,7 @@ This command changes the visibility state of a specified Widget.
 
 |Parameter Name|Details|
 |-|-|
-|TargetName|Specifies the target Widget name.|
+|Name|Specifies the widget name to modify.|
 |Visibility|Specifies the post-change Visibility.|
 
 ## MoveCanvasPanelSlot Command
@@ -391,8 +392,8 @@ This command changes the position of a CanvasPanelSlot.
 |OverridePosition|Specifies whether to override the position.|
 |OverrideSize|Specifies whether to override the size.|
 |OverrideZOrder|Specifies whether to override the ZOrder.|
-|Steps|Only valid when the movement type is Step.|
-|BlendExp|Only valid when the movement type is Ease.|
+|Steps|Specifies the number of steps, used by the Step fade function.|
+|BlendExp|Specifies the exponent used by certain blend functions to control the shape of the curve.|
 |WaitForCompletion|Waits for animation completion before proceeding to the next command.|
 
 ## AutoSave Command
@@ -470,8 +471,8 @@ This command manipulates the Scalar parameter of Image or Retainer Box material.
 |Duration|Specifies the duration of the change in seconds.|
 |ChangeType|Specifies whether to use absolute value or relative value from current value.|
 |EndValue|Specifies the target value after change.|
-|Steps|Only valid when the easing function is Step.|
-|BlendExp|Only valid when the easing function is Ease.|
+|Steps|Specifies the number of steps, used by the Step fade function.|
+|BlendExp|Specifies the exponent used by certain blend functions to control the shape of the curve.|
 |WaitForCompletion|Waits for animation completion before proceeding to the next command.|
 
 ## ChangeMaterialTextureParameter Command
