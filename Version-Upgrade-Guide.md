@@ -1,6 +1,7 @@
 This page outlines the steps required to upgrade from previous versions.
 
 - [Upgrade Steps](#upgrade-steps)
+    - [Ver.1.11.0+](#ver1110)
     - [Ver.1.10.0+](#ver1100)
     - [Ver.1.8.0+](#ver180)
     - [Ver.1.7.0+](#ver170)
@@ -9,6 +10,14 @@ This page outlines the steps required to upgrade from previous versions.
     - [Ver.1.2.0+](#ver120)
 
 ## Upgrade Steps
+
+### Ver.1.11.0+
+
+#### Impact of Editor Extension (ShidenInput) Specification Changes
+
+Several specifications of ShidenInput have been changed, and only classes inheriting from EUW_ShidenInputBase can now be used for command definitions.
+If your class does not inherit from EUW_ShidenInputBase, we apologize for the inconvenience, but we recommend rebuilding it.
+Also, if you encounter any compilation errors, please make appropriate corrections.
 
 ### Ver.1.10.0+
 
