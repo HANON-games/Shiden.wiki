@@ -110,60 +110,92 @@ Expression: [1, 2, 3] + [4, 5, 6]
 結果: [5, 7, 9]
 ```
 
-## 数学関数
+## 関数
 
-Expression では多数の数学関数が使用できます:
+Expression では多数の関数が使用できます:
 
 ### 三角関数
 
 | 関数 | 説明 | 例 |
 |-|-|-|
-| `sin(x)` | サイン (ラジアン) | `sin(1.57)` → `1.0` |
-| `cos(x)` | コサイン (ラジアン) | `cos(0)` → `1.0` |
-| `tan(x)` | タンジェント (ラジアン) | `tan(0.785)` → `1.0` |
-| `asin(x)` | アークサイン | `asin(1)` → `1.57` |
-| `acos(x)` | アークコサイン | `acos(1)` → `0.0` |
-| `atan(x)` | アークタンジェント | `atan(1)` → `0.785` |
-| `atan2(y, x)` | 2引数アークタンジェント | `atan2(1, 1)` → `0.785` |
+| `Sin(x)` | サイン (ラジアン) | `Sin(1.57)` → `1.0` |
+| `Cos(x)` | コサイン (ラジアン) | `Cos(0)` → `1.0` |
+| `Tan(x)` | タンジェント (ラジアン) | `Tan(0.785)` → `1.0` |
+| `Asin(x)` | アークサイン | `Asin(1)` → `1.57` |
+| `Acos(x)` | アークコサイン | `Acos(1)` → `0.0` |
+| `Atan(x)` | アークタンジェント | `Atan(1)` → `0.785` |
+| `Atan2(y, x)` | 2引数アークタンジェント | `Atan2(1, 1)` → `0.785` |
 
 ### 指数・対数関数
 
 | 関数 | 説明 | 例 |
 |-|-|-|
-| `sqrt(x)` | 平方根 | `sqrt(16)` → `4.0` |
-| `pow(x, y)` | べき乗 | `pow(2, 3)` → `8.0` |
-| `exp(x)` | 指数関数 (e^x) | `exp(1)` → `2.718` |
-| `log(x)`, `ln(x)` | 自然対数 | `log(2.718)` → `1.0` |
-| `log10(x)` | 常用対数 | `log10(100)` → `2.0` |
-
+| `Sqrt(x)` | 平方根 | `Sqrt(16)` → `4.0` |
+| `Pow(x, y)` | べき乗 | `Pow(2, 3)` → `8.0` |
+| `Exp(x)` | 指数関数 (e^x) | `Exp(1)` → `2.718` |
+| `Log(x)`, `Ln(x)` | 自然対数 | `Log(2.718)` → `1.0` |
+| `Log10(x)` | 常用対数 | `Log10(100)` → `2.0` |
 ### 丸め関数
 
 | 関数 | 説明 | 例 |
 |-|-|-|
-| `abs(x)` | 絶対値 | `abs(-5)` → `5.0` |
-| `floor(x)` | 切り捨て | `floor(3.7)` → `3.0` |
-| `ceil(x)` | 切り上げ | `ceil(3.2)` → `4.0` |
-| `round(x)` | 四捨五入 | `round(3.5)` → `4.0` |
-| `trunc(x)` | 整数部分を取得 | `trunc(3.7)` → `3.0` |
-| `frac(x)` | 小数部分を取得 | `frac(3.7)` → `0.7` |
+| `Abs(x)` | 絶対値 | `Abs(-5)` → `5.0` |
+| `Floor(x)` | 切り捨て | `Floor(3.7)` → `3.0` |
+| `Ceil(x)` | 切り上げ | `Ceil(3.2)` → `4.0` |
+| `Round(x)` | 四捨五入 | `Round(3.5)` → `4.0` |
+| `Trunc(x)` | 整数部分を取得 | `Trunc(3.7)` → `3.0` |
+| `Frac(x)` | 小数部分を取得 | `Frac(3.7)` → `0.7` |
 
 ### その他の数学関数
 
 | 関数 | 説明 | 例 |
 |-|-|-|
-| `min(x, y)` | 最小値 | `min(5, 3)` → `3.0` |
-| `max(x, y)` | 最大値 | `max(5, 3)` → `5.0` |
-| `clamp(value, min, max)` | 値を範囲内に制限 | `clamp(10, 0, 5)` → `5.0` |
-| `lerp(a, b, t)` | 線形補間 | `lerp(0, 10, 0.5)` → `5.0` |
-| `invlerp(min, max, value)` | 逆線形補間 | `invlerp(0, 10, 5)` → `0.5` |
-| `sign(x)` | 符号を取得 (-1, 0, 1) | `sign(-5)` → `-1.0` |
+| `Min(x, y)` | 最小値 | `Min(5, 3)` → `3.0` |
+| `Max(x, y)` | 最大値 | `Max(5, 3)` → `5.0` |
+| `Clamp(value, min, max)` | 値を範囲内に制限 | `Clamp(10, 0, 5)` → `5.0` |
+| `Lerp(a, b, t)` | 線形補間 | `Lerp(0, 10, 0.5)` → `5.0` |
+| `Invlerp(min, max, value)` | 逆線形補間 | `Invlerp(0, 10, 5)` → `0.5` |
+| `Sign(x)` | 符号を取得 (-1, 0, 1) | `Sign(-5)` → `-1.0` |
 
 ### 角度変換関数
 
 | 関数 | 説明 | 例 |
 |-|-|-|
-| `radians(x)`, `deg2rad(x)` | 度をラジアンに変換 | `radians(180)` → `3.14` |
-| `degrees(x)`, `rad2deg(x)` | ラジアンを度に変換 | `degrees(3.14)` → `180.0` |
+| `Radians(x)`, `Deg2Rad(x)` | 度をラジアンに変換 | `Radians(180)` → `3.14` |
+| `Degrees(x)`, `Rad2Deg(x)` | ラジアンを度に変換 | `Degrees(3.14)` → `180.0` |
+
+### 文字列関数
+
+| 関数 | 説明 | 例 |
+|-|-|-|
+| `HasSpace(s)` | 文字列に空白が含まれるか | `HasSpace("Hello World")` → `true` |
+| `IsEmpty(s)` | 文字列が空か | `IsEmpty("")` → `true` |
+| `Contains(s, substr)` | 部分文字列を含むか | `Contains("Hello", "lo")` → `true` |
+| `StartsWith(s, prefix)` | 指定の接頭辞で始まるか | `StartsWith("Hello", "He")` → `true` |
+| `EndsWith(s, suffix)` | 指定の接尾辞で終わるか | `EndsWith("Hello", "lo")` → `true` |
+
+### 型変換関数
+
+| 関数 | 説明 | 例 |
+|-|-|-|
+| `ToString(x)` | 文字列に変換 | `ToString(3)` → `"3"` |
+| `ToInt(x)` | 文字列を整数に変換 | `ToInt("3.7")` → `3` |
+| `ToFloat(x)` | 浮動小数点数に変換 | `ToFloat("5")` → `5.0` |
+| `ToBool(x)` | 真偽値に変換 | `ToBool("1")` → `true` |
+| `ToVector2(x, y)` | Vector2 に変換 | `ToVector2("X=3 Y=4")` → `[3.0, 4.0]` |
+| `ToVector3(x, y, z)` | Vector3 に変換 | `ToVector3("X=1 Y=2 Z=3")` → `[1.0, 2.0, 3.0]` |
+
+### エディタ向け関数 (ランタイムでは使用不可)
+
+| 関数 | 説明 | 例 |
+|-|-|-|
+| `IsReadOnlyVariable(var)` | 変数が読み取り専用か | `IsReadOnlyVariable("{System::PlatformName}")` → `true` |
+| `IsWritableVariable(var)` | 変数が書き込み可能か | `IsWritableVariable("{User::Score}")` → `true` |
+| `GetVariableDefaultValue(var)` | 変数のデフォルト値を文字列型で取得 | `GetVariableDefaultValue("{User::PlayerName}")` → `"Player1"` |
+| `GetVariableType(var)` | 変数の型を取得 | `GetVariableType("{User::Health}")` → `"Integer"` |
+| `IsSingleVariable(var)` | 単一変数かどうかを取得 | `IsSingleVariable("{User::Level}")` → `true` |
+| `HasVariable(var)` | 変数を含むかどうかを取得 | `HasVariable("test: {System::LanguageIndex}")` → `true` |
+| `IsCalledFromMacro()` | マクロから呼び出されているかどうかを取得 | `IsCalledFromMacro()` → `false` |
 
 ## 変数の参照
 

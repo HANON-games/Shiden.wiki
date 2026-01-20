@@ -109,60 +109,93 @@ Expression: [1, 2, 3] + [4, 5, 6]
 Result: [5, 7, 9]
 ```
 
-## Mathematical Functions
+## Functions
 
-Expression provides numerous mathematical functions:
+Expression provides numerous functions:
 
 ### Trigonometric Functions
 
 | Function | Description | Example |
 |-|-|-|
-| `sin(x)` | Sine (radians) | `sin(1.57)` → `1.0` |
-| `cos(x)` | Cosine (radians) | `cos(0)` → `1.0` |
-| `tan(x)` | Tangent (radians) | `tan(0.785)` → `1.0` |
-| `asin(x)` | Arc sine | `asin(1)` → `1.57` |
-| `acos(x)` | Arc cosine | `acos(1)` → `0.0` |
-| `atan(x)` | Arc tangent | `atan(1)` → `0.785` |
-| `atan2(y, x)` | Two-argument arc tangent | `atan2(1, 1)` → `0.785` |
+| `Sin(x)` | Sine (radians) | `Sin(1.57)` → `1.0` |
+| `Cos(x)` | Cosine (radians) | `Cos(0)` → `1.0` |
+| `Tan(x)` | Tangent (radians) | `Tan(0.785)` → `1.0` |
+| `Asin(x)` | Arc sine | `Asin(1)` → `1.57` |
+| `Acos(x)` | Arc cosine | `Acos(1)` → `0.0` |
+| `Atan(x)` | Arc tangent | `Atan(1)` → `0.785` |
+| `Atan2(y, x)` | Two-argument arc tangent | `Atan2(1, 1)` → `0.785` |
 
 ### Exponential and Logarithmic Functions
 
 | Function | Description | Example |
 |-|-|-|
-| `sqrt(x)` | Square root | `sqrt(16)` → `4.0` |
-| `pow(x, y)` | Power | `pow(2, 3)` → `8.0` |
-| `exp(x)` | Exponential function (e^x) | `exp(1)` → `2.718` |
-| `log(x)`, `ln(x)` | Natural logarithm | `log(2.718)` → `1.0` |
-| `log10(x)` | Common logarithm | `log10(100)` → `2.0` |
+| `Sqrt(x)` | Square root | `Sqrt(16)` → `4.0` |
+| `Pow(x, y)` | Power | `Pow(2, 3)` → `8.0` |
+| `Exp(x)` | Exponential function (e^x) | `Exp(1)` → `2.718` |
+| `Log(x)`, `Ln(x)` | Natural logarithm | `Log(2.718)` → `1.0` |
+| `Log10(x)` | Common logarithm | `Log10(100)` → `2.0` |
 
 ### Rounding Functions
 
 | Function | Description | Example |
 |-|-|-|
-| `abs(x)` | Absolute value | `abs(-5)` → `5.0` |
-| `floor(x)` | Round down | `floor(3.7)` → `3.0` |
-| `ceil(x)` | Round up | `ceil(3.2)` → `4.0` |
-| `round(x)` | Round to nearest | `round(3.5)` → `4.0` |
-| `trunc(x)` | Get integer part | `trunc(3.7)` → `3.0` |
-| `frac(x)` | Get fractional part | `frac(3.7)` → `0.7` |
+| `Abs(x)` | Absolute value | `Abs(-5)` → `5.0` |
+| `Floor(x)` | Round down | `Floor(3.7)` → `3.0` |
+| `Ceil(x)` | Round up | `Ceil(3.2)` → `4.0` |
+| `Round(x)` | Round to nearest | `Round(3.5)` → `4.0` |
+| `Trunc(x)` | Get integer part | `Trunc(3.7)` → `3.0` |
+| `Frac(x)` | Get fractional part | `Frac(3.7)` → `0.7` |
 
 ### Other Mathematical Functions
 
 | Function | Description | Example |
 |-|-|-|
-| `min(x, y)` | Minimum value | `min(5, 3)` → `3.0` |
-| `max(x, y)` | Maximum value | `max(5, 3)` → `5.0` |
-| `clamp(value, min, max)` | Clamp value to range | `clamp(10, 0, 5)` → `5.0` |
-| `lerp(a, b, t)` | Linear interpolation | `lerp(0, 10, 0.5)` → `5.0` |
-| `invlerp(min, max, value)` | Inverse linear interpolation | `invlerp(0, 10, 5)` → `0.5` |
-| `sign(x)` | Get sign (-1, 0, 1) | `sign(-5)` → `-1.0` |
+| `Min(x, y)` | Minimum value | `Min(5, 3)` → `3.0` |
+| `Max(x, y)` | Maximum value | `Max(5, 3)` → `5.0` |
+| `Clamp(value, min, max)` | Clamp value to range | `Clamp(10, 0, 5)` → `5.0` |
+| `Lerp(a, b, t)` | Linear interpolation | `Lerp(0, 10, 0.5)` → `5.0` |
+| `Invlerp(min, max, value)` | Inverse linear interpolation | `Invlerp(0, 10, 5)` → `0.5` |
+| `Sign(x)` | Get sign (-1, 0, 1) | `Sign(-5)` → `-1.0` |
 
 ### Angle Conversion Functions
 
 | Function | Description | Example |
 |-|-|-|
-| `radians(x)`, `deg2rad(x)` | Convert degrees to radians | `radians(180)` → `3.14` |
-| `degrees(x)`, `rad2deg(x)` | Convert radians to degrees | `degrees(3.14)` → `180.0` |
+| `Radians(x)`, `Deg2Rad(x)` | Convert degrees to radians | `Radians(180)` → `3.14` |
+| `Degrees(x)`, `Rad2Deg(x)` | Convert radians to degrees | `Degrees(3.14)` → `180.0` |
+
+## String Functions
+
+| Function | Description | Example |
+|-|-|-|
+| `HasSpace(s)` | Check if string contains spaces | `HasSpace("Hello World")` → `true` |
+| `IsEmpty(s)` | Check if string is empty | | `IsEmpty("")` → `true` |
+| `Contains(s, substr)` | Check if string contains substring | `Contains("Hello", "lo")` → `true` |
+| `StartsWith(s, prefix)` | Check if string starts with prefix | `StartsWith("Hello", "He")` → `true` |
+| `EndsWith(s, suffix)` | Check if string ends with suffix | `EndsWith("Hello", "lo")` → `true` |
+
+## Type Conversion Functions
+
+| Function | Description | Example |
+|-|-|-|
+| `ToString(x)` | Convert to string | `ToString(3)` → `"3"` |
+| `ToInt(x)` | Convert string to integer | `ToInt("3.7")` → `3` |
+| `ToFloat(x)` | Convert to floating point number | `ToFloat("5")` → `5.0` | |
+| `ToBool(x)` | Convert to boolean | `ToBool("1")` → `true` |
+| `ToVector2(x)` | Convert to Vector2D | `ToVector2("X=3 Y=4")` → `[3.0, 4.0]` |
+| `ToVector3(x)` | Convert to Vector3D | `ToVector3("X=1 Y=2 Z=3")` → `[1.0, 2.0, 3.0]` |
+
+## Editor Functions (Not available at runtime)
+
+| Function | Description | Example |
+|-|-|-|
+| `IsReadOnlyVariable(var)` | Check if variable is read-only | `IsReadOnlyVariable("{System::PlatformName}")` → `true` |
+| `IsWritableVariable(var)` | Check if variable is writable | `IsWritableVariable("{User::Score}")` → `true` |
+| `GetVariableDefaultValue(var)` | Get default value of variable as string | `GetVariableDefaultValue("{User::PlayerName}")` → `"Player1"` |
+| `GetVariableType(var)` | Get type of variable | `GetVariableType("{User::Health}")` → `"Integer"` |
+| `IsSingleVariable(var)` | Check if variable is a single variable | `IsSingleVariable("{User::Level}")` → `true` |
+| `HasVariable(var)` | Check if variable exists | `HasVariable("test: {System::LanguageIndex}")` → `true` |
+| `IsCalledFromMacro()` | Check if called from macro | `IsCalledFromMacro()` → `false` |
 
 ## Variable References
 

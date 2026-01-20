@@ -18,11 +18,12 @@ The following items can be configured:
 |Presets|Saved presets are recorded here.|
 |CommandDefinitions|Specifies command definitions.<br>Commands included in these definitions are loaded into the editor.|
 |AdditionalTextTypes|Specifies additional Text Types used in Text Widget.|
-|WidgetClass|Specifies the Widget used in-game and in preview.|
-|TargetFrameRate|Specifies the target frame rate.|
+|DefaultWidgetClass|Specifies the Default Widget used in-game and in preview.|
 |UserVariableDefinitions|Allows defining UserVariables.|
 |SystemVariableDefinitions|Allows defining SystemVariables.|
 |AutoSaveOnMobileAppWillDeactivate|Saves to the `Auto Save` slot just before the application becomes inactive.|
+|UserSaveGameClass|Specifies the SaveGame class used as UserSaveGame.|
+|SystemSaveGameClass|Specifies the SaveGame class used as SystemSaveGame.|
 
 ![image](img/config01.png)
 
@@ -33,8 +34,12 @@ The following items can be configured:
 |Item Name|Details|
 |-|-|
 |CommandRedirectors|Specifies CommandRedirectors. When the Shiden editor starts, command names and arguments are rewritten according to these Redirectors settings.|
+|PreviewSize|Specifies the size of the preview window.|
 |ShidenDebuggerRefreshInterval|Specifies the refresh interval for the debugger.|
 |AutoSaveScenario|Specifies whether to enable automatic saving of scenarios.|
 |DefaultCommand|Specifies the default command name set when adding new lines in the Shiden editor.|
+|UseAdvancedMode|Specifies whether to use Advanced Mode. Enabling Advanced Mode increases the number of items displayed in the editor.|
+|ShowAllVisibilityConditionItems|Specifies whether to display all command arguments in the editor regardless of visibility conditions.|
+|ExpandPresets|Specifies whether to expand presets when exporting to CSV/JSON.|
 
 ![image](img/config02.png)

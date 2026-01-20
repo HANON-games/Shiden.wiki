@@ -14,8 +14,9 @@ Open the Widget you just created and edit the following functions:
 
 |Function Name|Details|
 |-|-|
+|Initialize|Initialization process called only once at the beginning.|
 |InitInputTemplate|Parameters specified in the Data Asset are passed.<br>Use this to change display content based on parameters.|
-|SetValueFromString|The value loaded from the scenario is passed.<br>Set this value in the Widget's input field.|
+|SetLiteralValue|The value loaded from the scenario is passed.<br>Set this value in the Widget's input field.|
 |GetValueAsString|Passes the input value to the Shiden Editor.<br>This value will be reflected in the scenario.<br>Convert the input value to a string and return it.|
 
 To notify the Shiden Editor that a value has been input to the Widget, call the OnValueChanged function of EUW_ShidenInputBase.

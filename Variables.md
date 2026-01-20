@@ -44,6 +44,7 @@ If it is Any, any asset can be specified.
 Variables can be modified using the following commands:
 
 - AssignVariable command
+- AssignExpression command
 - Calculation command
 - Random command
 
