@@ -29,6 +29,8 @@ These are macros intended for use with Shiden Actor.
 |-|-|
 |IsAutoTextMode|Returns whether auto mode is enabled.|
 |SetAutoTextMode|Toggles auto mode.|
+|IsGalleryMode|Returns whether gallery mode is enabled.|
+|SetGalleryMode|Toggles gallery mode.|
 |GetOrLoadAsset|Gets an asset from a path and loads it if necessary.<br>Primarily intended to be called within commands.|
 |UnloadAssets|Disposes of loaded assets.|
 |MakeErrorMessage|Creates an error message.<br>Primarily intended to be called within commands.|
@@ -38,6 +40,15 @@ These are macros intended for use with Shiden Actor.
 |ClearBacklogItems|Clears the Backlog content.|
 |GetShidenTextTypes|Gets the list of TextTypes.|
 |ClearAllCache|Deletes all Shiden-related cache.|
+|IsScreenFadeCompleted|Returns whether the global screen fade for the specified layer is completed.|
+|ResetScreenFadeLayers|Resets all screen fade layers.|
+|PlayGlobalBGM|Plays a global BGM that persists across scenarios.|
+|StopGlobalBGM|Stops the global BGM with the specified track ID.|
+|StopGlobalBGMs|Stops all global BGMs.|
+|AdjustGlobalBGMVolume|Adjusts the volume of a global BGM.|
+|PauseGlobalBGM|Pauses or unpauses the global BGM with the specified track ID.|
+|PauseAllGlobalBGMs|Pauses or unpauses all global BGMs.|
+|GetValueOrDefault|Gets the value of an FShidenOptionalString. Returns the default value if no value is set.|
 
 ### ShidenSaveBlueprintLibrary
 
@@ -47,11 +58,19 @@ These are macros intended for use with Shiden Actor.
 |SaveUserData|Saves to a user slot.<br>Thumbnail and SlotMetadata contain information to be displayed on the save screen.|
 |SaveSystemData|Performs a user-defined system save.|
 |SavePredefinedSystemData|Performs a predefined system save.|
+|PrepareUserData|Prepares a user save game instance before saving.<br>Use this when you need to customize the save game before committing.|
+|CommitUserData|Commits a prepared user save game to storage.|
+|PrepareSystemData|Prepares a system save game instance before saving.<br>Use this when you need to customize the save game before committing.|
+|CommitSystemData|Commits a prepared system save game to storage.|
 |AcquireSaveSlots|Gets save slot information.|
-|LoadUserData|Loads save data from a user slot.|
+|LoadUserData|Retrieves and applies save data from a user slot.|
 |GetLatestUserSaveSlotName|Gets the slot name of the most recent user slot.|
-|LoadSystemData|Loads user-defined system save data.|
-|LoadPredefinedSystemData|Loads predefined system save data.|
+|LoadSystemData|Retrieves and applies user-defined system save data.|
+|LoadPredefinedSystemData|Retrieves and applies predefined system save data.|
+|RetrieveUserData|Retrieves user save data without applying it.<br>Use this when you need to inspect or modify the save game before applying.|
+|ApplyUserData|Applies a retrieved user save game to the current game state.|
+|RetrieveSystemData|Retrieves system save data without applying it.<br>Use this when you need to inspect or modify the save game before applying.|
+|ApplySystemData|Applies a retrieved system save game to the current game state.|
 |DeleteUserData|Deletes user save data.|
 |DeleteSystemData|Deletes user-defined system save data.|
 |DeletePredefinedSystemData|Deletes predefined system save data.|
@@ -125,6 +144,7 @@ These are macros intended for use with Shiden Actor.
 |UpdateLocalVector3|Updates a vector3 type LocalVariable.|
 |FindLocalVariableDefinition|Gets the definition of a LocalVariable.|
 |FindLocalVariable|Gets a LocalVariable.|
+|FindLocalVariableAsString|Gets a LocalVariable and converts it to a string.|
 |ResetLocalVariable|Changes a LocalVariable's value to its default.|
 |RemoveLocalVariablesInCurrentScope|Removes LocalVariable values in the current scope.|
 |RemoveLocalVariablesInProcess|Removes LocalVariable values in the specified process.|
@@ -135,7 +155,7 @@ These are macros intended for use with Shiden Actor.
 |SetBGMVolume|Changes the BGM volume.|
 |SetSEVolume|Changes the SE volume.|
 |SetVoiceVolume|Changes the Voice volume.|
-|InitPredefinedSystemVariables|Changes PredefinedSystemVariable values to their defaults.|
+|ResetPredefinedSystemVariables|Changes PredefinedSystemVariable values to their defaults.|
 |GetPredefinedSystemVariable|Gets a PredefinedSystemVariable.|
 |FindPredefinedSystemVariableDefinition|Gets the definition of a PredefinedSystemVariable.|
 
@@ -145,19 +165,24 @@ These are macros intended for use with Shiden Actor.
 |-|-|
 |GetCommandArguments|Gets command arguments.|
 
-## ScenarioManager
+## ShidenManager
 
 All of these are intended to be called within commands or hook functions.
 
 |Function Name|Details|
 |-|-|
-|FindShidenDigitalInput|Gets input values.|
+|FindShidenDigitalInput|Gets the state of a digital input action.|
+|FindShidenAxis1DInput|Gets the state of a 1D axis input action.|
+|FindShidenAxis2DInput|Gets the state of a 2D axis input action.|
+|FindShidenAxis3DInput|Gets the state of a 3D axis input action.|
 |PlaySound|Plays 2D sound.|
-|StopSound|Stops 2D sound.<br>Cannot be used for SE.|
-|StopVoices|Stops all playing voice audio.|
+|StopSound|Stops the sound with the specified track ID.<br>Cannot be used for SE.|
+|StopSounds|Stops all sounds of the specified type.|
 |AdjustBGMVolume|Changes the volume of currently playing BGM.|
+|PauseSound|Pauses or resumes the sound with the specified track ID.|
 |PauseAllSounds|Pauses or resumes all sounds.|
 |PlayForceFeedback|Vibrates the controller or smartphone.|
+|GetVoicePlaybackState|Gets the playback state and audio level of the voice on the specified track.<br>Useful for lip sync animation.|
 
 ## ShidenWidget
 

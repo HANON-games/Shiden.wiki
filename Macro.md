@@ -9,7 +9,7 @@ Using macros provides the following benefits and allows for efficient scenario c
 - You can combine frequently used sequences of commands
     - Reduces repetitive input
     - When you want to change behavior, you only need to modify the macro
-- Using the RunMacroAsParallel command, you can execute macros while running scenarios
+- Using the RunMacroInParallel command, you can execute macros while running scenarios
 - Since macro arguments can be freely defined, you can freely decide input/output formats when creating scenarios centered around CSV/JSON data
 
 ## How to Create Macros

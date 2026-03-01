@@ -17,11 +17,11 @@ There are 7 variable data types:
 
 - Boolean
 - String
-- AssetPath
 - Integer
 - Float
 - Vector2
 - Vector3
+- AssetPath
 
 > [!NOTE]
 > AssetPath type is an alias of String type.
@@ -72,6 +72,7 @@ PredefinedSystemVariable stores system variables that may be changed in-game.
 |BlipIntervalCharacters|Specifies the interval in characters for playing the blip sound when TextBlipTriggerMode is set to CharacterInterval.|
 |SkipCondition|Specifies the conditions under which text can be skipped.|
 |ClickWaitingGlyph|Specifies the click waiting glyph.|
+|IsGalleryMode|Specifies whether gallery mode is active.|
 |PlatformName|Contains the platform name. This value is automatically updated.|
 
 ## Changing PredefinedSystemVariable Default Values

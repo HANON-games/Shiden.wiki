@@ -173,6 +173,7 @@ Expression provides numerous functions:
 | `Contains(s, substr)` | Check if string contains substring | `Contains("Hello", "lo")` → `true` |
 | `StartsWith(s, prefix)` | Check if string starts with prefix | `StartsWith("Hello", "He")` → `true` |
 | `EndsWith(s, suffix)` | Check if string ends with suffix | `EndsWith("Hello", "lo")` → `true` |
+| `Length(s)` | Get length of string | `Length("Hello")` → `5` |
 
 ## Type Conversion Functions
 
@@ -195,6 +196,7 @@ Expression provides numerous functions:
 | `GetVariableType(var)` | Get type of variable | `GetVariableType("{User::Health}")` → `"Integer"` |
 | `IsSingleVariable(var)` | Check if variable is a single variable | `IsSingleVariable("{User::Level}")` → `true` |
 | `HasVariable(var)` | Check if variable exists | `HasVariable("test: {System::LanguageIndex}")` → `true` |
+| `IsScenarioGuidOrPath(s)` | Check if scenario GUID or path exists | `IsScenarioGuidOrPath("/Game/Scenarios/Intro")` → `true` |
 | `IsCalledFromMacro()` | Check if called from macro | `IsCalledFromMacro()` → `false` |
 
 ## Variable References

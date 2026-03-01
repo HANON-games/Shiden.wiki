@@ -29,17 +29,33 @@ The following items can be configured:
 
 ## Editor Preferences
 
+Editor Preferences has two types of settings: project-wide settings and per-user settings.
+
+### Project-wide Settings
+
 The following items can be configured:
 
 |Item Name|Details|
 |-|-|
 |CommandRedirectors|Specifies CommandRedirectors. When the Shiden editor starts, command names and arguments are rewritten according to these Redirectors settings.|
+|DefaultCommand|Specifies the default command name set when adding new lines in the Shiden editor.|
+|ExpandPresets|Specifies whether to expand presets when exporting to CSV/JSON.|
+|EnableScenarioSync|Specifies whether to enable bidirectional synchronization between scenario assets and external CSV/JSON files.<br>When enabled, external file changes are automatically imported and scenario assets can be exported to external files.|
+|ScenarioSyncFormat|Specifies the file format (CSV or JSON) used for scenario synchronization.|
+|ScenarioSyncDirectoryPath|Specifies the directory path for scenario file synchronization, relative to the project directory.|
+
+### Per-user Settings
+
+The following items can be configured:
+
+|Item Name|Details|
+|-|-|
 |PreviewSize|Specifies the size of the preview window.|
+|CombineEditorWindows|Specifies whether to combine the scenario editor and preview window into a single window.|
+|PreviewPosition|Specifies whether to display the preview window on the left or right side when editor windows are combined.|
 |ShidenDebuggerRefreshInterval|Specifies the refresh interval for the debugger.|
 |AutoSaveScenario|Specifies whether to enable automatic saving of scenarios.|
-|DefaultCommand|Specifies the default command name set when adding new lines in the Shiden editor.|
 |UseAdvancedMode|Specifies whether to use Advanced Mode. Enabling Advanced Mode increases the number of items displayed in the editor.|
-|ShowAllVisibilityConditionItems|Specifies whether to display all command arguments in the editor regardless of visibility conditions.|
-|ExpandPresets|Specifies whether to expand presets when exporting to CSV/JSON.|
+|ForceShowAllCommandArguments|Specifies whether to display all command arguments in the editor regardless of visibility conditions.|
 
 ![image](img/config02.png)

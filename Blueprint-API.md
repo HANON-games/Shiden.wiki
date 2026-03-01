@@ -29,6 +29,8 @@ Shiden Actor で使用することを想定したマクロです。
 |-|-|
 |IsAutoTextMode|オートモードかどうかを返します。|
 |SetAutoTextMode|オートモードの切り替えを行います。|
+|IsGalleryMode|ギャラリーモードかどうかを返します。|
+|SetGalleryMode|ギャラリーモードの切り替えを行います。|
 |GetOrLoadAsset|パスからアセットを取得し、必要があれば読み込みます。<br>主にコマンドの中で呼ぶことを想定しています。|
 |UnloadAssets|ロード済みのアセットを破棄します。|
 |MakeErrorMessage|エラーメッセージを作成します。<br>主にコマンドの中で呼ぶことを想定しています。|
@@ -38,6 +40,15 @@ Shiden Actor で使用することを想定したマクロです。
 |ClearBacklogItems|Backlog の内容を消去します。|
 |GetShidenTextTypes|TextType の一覧を取得します。|
 |ClearAllCache|Shiden 関連のすべてのキャッシュを削除します。|
+|IsScreenFadeCompleted|指定したレイヤーのグローバルフェード処理が完了したかどうかを返します。|
+|ResetScreenFadeLayers|すべてのスクリーンフェードレイヤーをリセットします。|
+|PlayGlobalBGM|シナリオを跨いで再生されるグローバル BGM を再生します。|
+|StopGlobalBGM|指定したトラック ID のグローバル BGM を停止します。|
+|StopGlobalBGMs|すべてのグローバル BGM を停止します。|
+|AdjustGlobalBGMVolume|グローバル BGM の音量を変更します。|
+|PauseGlobalBGM|指定したトラック ID のグローバル BGM を一時停止または再開します。|
+|PauseAllGlobalBGMs|すべてのグローバル BGM を一時停止または再開します。|
+|GetValueOrDefault|FShidenOptionalString の値を取得します。値がない場合はデフォルト値を返します。|
 
 ### ShidenSaveBlueprintLibrary
 
@@ -47,11 +58,19 @@ Shiden Actor で使用することを想定したマクロです。
 |SaveUserData|ユーザスロットにセーブをします。<br>Thumbnail、SlotMetadata には主にセーブ画面に表示したい情報を入れます。|
 |SaveSystemData|ユーザ定義のシステムセーブをします。|
 |SavePredefinedSystemData|事前定義のシステムセーブをします。|
+|PrepareUserData|保存前のユーザーセーブゲームインスタンスを準備します。<br>コミット前にカスタマイズが必要な場合に使用します。|
+|CommitUserData|準備済みのユーザーセーブゲームをストレージに書き込みます。|
+|PrepareSystemData|保存前のシステムセーブゲームインスタンスを準備します。<br>コミット前にカスタマイズが必要な場合に使用します。|
+|CommitSystemData|準備済みのシステムセーブゲームをストレージに書き込みます。|
 |AcquireSaveSlots|セーブスロットの情報を取得します。|
-|LoadUserData|ユーザスロットからセーブデータをロードをします。|
+|LoadUserData|ユーザスロットからセーブデータを取得して適用します。|
 |GetLatestUserSaveSlotName|最新のユーザースロットのスロット名を取得します。|
-|LoadSystemData|ユーザ定義のシステムセーブをロードします。|
-|LoadPredefinedSystemData|事前定義のシステムセーブをロードします。|
+|LoadSystemData|ユーザ定義のシステムセーブを取得して適用します。|
+|LoadPredefinedSystemData|事前定義のシステムセーブを取得して適用します。|
+|RetrieveUserData|ユーザスロットからセーブデータを取得します（適用はしません）。<br>適用前に内容を確認・変更したい場合に使用します。|
+|ApplyUserData|取得済みのユーザーセーブゲームを現在のゲーム状態に適用します。|
+|RetrieveSystemData|システムセーブデータを取得します（適用はしません）。<br>適用前に内容を確認・変更したい場合に使用します。|
+|ApplySystemData|取得済みのシステムセーブゲームを現在のゲーム状態に適用します。|
 |DeleteUserData|ユーザセーブを削除します。|
 |DeleteSystemData|ユーザ定義のシステムセーブを削除します。|
 |DeletePredefinedSystemData|事前定義のシステムセーブを削除します。|
@@ -125,6 +144,7 @@ Shiden Actor で使用することを想定したマクロです。
 |UpdateLocalVector3|vector3 型の LocalVariable を更新します。|
 |FindLocalVariableDefinition|LocalVariable の定義を取得します。|
 |FindLocalVariable|LocalVariable を取得します。|
+|FindLocalVariableAsString|LocalVariable を取得し文字列に変換します。|
 |ResetLocalVariable|LocalVariable の値をデフォルト値に変更します。|
 |RemoveLocalVariablesInCurrentScope|現在のスコープにある LocalVariable の値を削除します。|
 |RemoveLocalVariablesInProcess|指定したプロセスにある LocalVariable の値を削除します。|
@@ -135,7 +155,7 @@ Shiden Actor で使用することを想定したマクロです。
 |SetBGMVolume|BGM ボリュームを変更します。|
 |SetSEVolume|SE ボリュームを変更します。|
 |SetVoiceVolume|Voice ボリュームを変更します。|
-|InitPredefinedSystemVariables|PredefinedSystemVariable の値をデフォルト値に変更します。|
+|ResetPredefinedSystemVariables|PredefinedSystemVariable の値をデフォルト値に変更します。|
 |GetPredefinedSystemVariable|PredefinedSystemVariable を取得します。|
 |FindPredefinedSystemVariableDefinition|PredefinedSystemVariable の定義を取得します。|
 
@@ -145,19 +165,24 @@ Shiden Actor で使用することを想定したマクロです。
 |-|-|
 |GetCommandArguments|コマンドの引数を取得します。|
 
-## ScenarioManager
+## ShidenManager
 
 すべてコマンドまたはフック関数の中で呼ぶことを想定しています。
 
 |関数名|詳細|
 |-|-|
-|FindShidenDigitalInput|入力値を取得します。|
+|FindShidenDigitalInput|デジタル入力の状態を取得します。|
+|FindShidenAxis1DInput|1D軸入力の状態を取得します。|
+|FindShidenAxis2DInput|2D軸入力の状態を取得します。|
+|FindShidenAxis3DInput|3D軸入力の状態を取得します。|
 |PlaySound|2Dサウンドを再生します。|
-|StopSound|2Dサウンドを停止します。<br>SEに対しては使用できません。|
-|StopVoices|再生されている音声をすべて止めます。|
+|StopSound|指定したトラックIDのサウンドを停止します。<br>SEに対しては使用できません。|
+|StopSounds|指定した種類のサウンドをすべて停止します。|
 |AdjustBGMVolume|再生中のBGMの音量を変更します。|
+|PauseSound|指定したトラックIDのサウンドを一時停止または再開します。|
 |PauseAllSounds|すべてのサウンドを一時停止もしくは再開します。|
 |PlayForceFeedback|コントローラまたはスマホを振動させます。|
+|GetVoicePlaybackState|指定したトラックIDのボイスの再生状態と音量レベルを取得します。<br>リップシンクアニメーション等に活用できます。|
 
 ## ShidenWidget
 

@@ -173,6 +173,7 @@ Expression では多数の関数が使用できます:
 | `Contains(s, substr)` | 部分文字列を含むか | `Contains("Hello", "lo")` → `true` |
 | `StartsWith(s, prefix)` | 指定の接頭辞で始まるか | `StartsWith("Hello", "He")` → `true` |
 | `EndsWith(s, suffix)` | 指定の接尾辞で終わるか | `EndsWith("Hello", "lo")` → `true` |
+| `Length(s)` | 文字列の長さを取得 | `Length("Hello")` → `5` |
 
 ### 型変換関数
 
@@ -195,6 +196,7 @@ Expression では多数の関数が使用できます:
 | `GetVariableType(var)` | 変数の型を取得 | `GetVariableType("{User::Health}")` → `"Integer"` |
 | `IsSingleVariable(var)` | 単一変数かどうかを取得 | `IsSingleVariable("{User::Level}")` → `true` |
 | `HasVariable(var)` | 変数を含むかどうかを取得 | `HasVariable("test: {System::LanguageIndex}")` → `true` |
+| `IsScenarioGuidOrPath(s)` | シナリオの GUID またはパスが存在するか | `IsScenarioGuidOrPath("/Game/Scenarios/Intro")` → `true` |
 | `IsCalledFromMacro()` | マクロから呼び出されているかどうかを取得 | `IsCalledFromMacro()` → `false` |
 
 ## 変数の参照
@@ -306,7 +308,7 @@ Expression システムは Blueprint からも使用できます。<br>
 | `TryEvaluateExpressionString` | 式を評価して文字列を取得 |
 | `TryEvaluateExpressionVector2` | 式を評価して Vector2D を取得 |
 | `TryEvaluateExpressionVector3` | 式を評価して Vector を取得 |
-| `TryValidateExpression` | 式の構文が正しいかを検証 |
+| `TryValidateExpression` | 式の構文が正しいかを検証（変数置換あり） |
 
 これらの関数は式の中に含まれる `{変数名}` を実際の変数の値に置き換えてから評価を行います。<br>
 `ProcessName` パラメータには対象のプロセス名を指定します（通常は "Default"）。
@@ -321,6 +323,7 @@ Expression システムは Blueprint からも使用できます。<br>
 | `TryEvaluateExpressionStringRaw` | 式をそのまま評価して文字列を取得 |
 | `TryEvaluateExpressionVector2Raw` | 式をそのまま評価して Vector2D を取得 |
 | `TryEvaluateExpressionVector3Raw` | 式をそのまま評価して Vector を取得 |
+| `TryValidateExpressionRaw` | 式の構文が正しいかを検証（変数置換なし） |
 
 Raw版の関数は変数置換を行わず、式をそのまま評価します。<br>
 変数を使用しない単純な計算や、すでに変数を置き換え済みの式を評価する場合に使用します。

@@ -12,5 +12,7 @@ The Interface includes the following functions:
 |OnPostPreProcessCommand|Called after PreProcessCommand is called.|
 |OnPreProcessCommand|Called before ProcessCommand is called.<br>Note that for commands that wait for input, this will be called every Tick.|
 |OnPostProcessCommand|Called after ProcessCommand is called.|
+|OnUserDataRetrieved|Called after user save data is retrieved from a save slot.|
+|OnSystemDataRetrieved|Called after system save data is retrieved.|
 
 ![image](img/hook01.png)
