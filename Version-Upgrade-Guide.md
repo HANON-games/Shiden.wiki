@@ -1,6 +1,7 @@
 This page outlines the steps required to upgrade from previous versions.
 
 - [Upgrade Steps](#upgrade-steps)
+    - [Ver.1.13.0+](#ver1130)
     - [Ver.1.11.0+](#ver1110)
     - [Ver.1.10.0+](#ver1100)
     - [Ver.1.8.0+](#ver180)
@@ -10,6 +11,13 @@ This page outlines the steps required to upgrade from previous versions.
     - [Ver.1.2.0+](#ver120)
 
 ## Upgrade Steps
+
+### Ver.1.13.0+
+
+#### Impact of Various Sample File Updates
+
+ShidenActor and other components may encounter compilation errors due to the support for Gallery Mode and updates to various sample files.
+If you encounter compilation errors, please refer to the sample implementations and make appropriate corrections.
 
 ### Ver.1.11.0+
 
