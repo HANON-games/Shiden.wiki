@@ -19,6 +19,11 @@ This page outlines the steps required to upgrade from previous versions.
 ShidenActor and other components may encounter compilation errors due to the support for Gallery Mode and updates to various sample files.
 If you encounter compilation errors, please refer to the sample implementations and make appropriate corrections.
 
+#### Impact of CommandDefinition Specification Changes
+
+Due to a revision in the CommandDefinition specification,
+if you have defined custom commands, you will need to reconfigure their arguments.
+
 ### Ver.1.11.0+
 
 #### Impact of Editor Extension (ShidenInput) Specification Changes
